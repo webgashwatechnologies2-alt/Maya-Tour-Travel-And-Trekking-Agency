@@ -1,0 +1,52 @@
+{
+  "name": "Maya Tour Travel and Trekking Agency",
+  "short_name": "Maya Tour Travel and Trekking Agency",
+  "description": "Premium Himachal journeys — treks, temples, valleys, and private expeditions crafted by local mountain guides.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#F5F7F5",
+  "theme_color": "#153f32",
+  "lang": "en-IN",
+  "scope": "/",
+  "orientation": "portrait",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    {
+      "src": "/assets/cloned/images/mayatourslogo.png",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Maya Tour Travel and Trekking Agency — Premium Himalayan Journeys"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Plan a Trip",
+      "url": "/trip-plan",
+      "icons": [
+        {
+          "src": "/assets/cloned/images/mayatourslogo.png",
+          "sizes": "1024x1024"
+        }
+      ]
+    },
+    {
+      "name": "Explore Treks",
+      "url": "/treks",
+      "icons": [
+        {
+          "src": "/assets/cloned/images/mayatourslogo.png",
+          "sizes": "1024x1024"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+lead-mail-config.php
+dist
+live-site.html
+live-site-clean.html
+preview.html
+nul
+tsconfig.tsbuildinfo
