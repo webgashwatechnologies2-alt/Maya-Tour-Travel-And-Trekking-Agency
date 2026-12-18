@@ -1,0 +1,56 @@
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Check build output
+        run: |
+          test -f out/index.html
+          ls out | head -30
+
+      - name: Setup SSH
+        env:
+          SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+          SSH_HOST: ${{ secrets.HOSTINGER_HOST }}
+          SSH_PORT: ${{ secrets.HOSTINGER_PORT }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$SSH_PORT" "$SSH_HOST" >> ~/.ssh/known_hosts
+
+      - name: Upload with rsync
+        env:
+          SSH_PORT: ${{ secrets.HOSTINGER_PORT }}
+          SSH_USER: ${{ secrets.HOSTINGER_USERNAME }}
+          SSH_HOST: ${{ secrets.HOSTINGER_HOST }}
+          TARGET: ${{ secrets.HOSTINGER_TARGET }}
+        run: |
+          rsync -avz \
+            --exclude 'api/' \
+            --exclude 'vendor/' \
+            --exclude '.htaccess' \
+            --exclude 'lead-mail-config.php' \
+            -e "ssh -i ~/.ssh/deploy_key -p $SSH_PORT" \
+            out/ "$SSH_USER@$SSH_HOST:$TARGET/"
