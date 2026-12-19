@@ -43,6 +43,12 @@ export default function ExploreSection({ logos = Logo_data, listRow2Data = listR
                 +91 98056 07017
               </span>
             </a>
+            <a className="flex mt-[0.4375rem] items-center gap-[0.4375rem] cursor-pointer max-lg:mt-2 max-lg:gap-2 2xl:mt-[7.5px] 2xl:gap-[7.5px] hover:text-primary hover:outline-primary hover:[text-decoration-color:var(--primary)]" data-component="link" href="tel:+91 86288 40599">
+              <Icon24 />
+              <span className="block min-w-0">
+                +91 86288 40599
+              </span>
+            </a>
           </div>
           <div className="flex mt-[17.5px] pt-[3.5px] flex-wrap gap-[10.5px] max-lg:mt-5 max-lg:pt-1 max-lg:gap-3 2xl:mt-[1.175rem] 2xl:pt-1 2xl:gap-[11.3px]">
             {logos.map((d, i) => <Logo key={i} d={d} styles={Logo_styles[i]} />)}

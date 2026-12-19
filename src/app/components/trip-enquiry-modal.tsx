@@ -164,7 +164,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
 
           <div className="mt-auto rounded-2xl border border-[#e2e6df] bg-white p-4">
             <p className="text-sm font-semibold text-[#173329]">Prefer to talk directly?</p>
-            <div className="mt-3 grid grid-cols-2 gap-2">
+            <div className="mt-3 grid grid-cols-1 gap-2">
               <a
                 href="https://wa.me/919805607017?text=Hi%20Maya%20Tours%2C%20I%20would%20like%20to%20plan%20a%20Himachal%20trip."
                 target="_blank"
@@ -173,12 +173,20 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
               >
                 WhatsApp us
               </a>
-              <a
-                href="tel:+919805607017"
-                className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#dfe4dc] px-3 text-xs font-bold text-[#29443a] transition hover:bg-[#f4f4ee]"
-              >
-                Call +91 98056 07017
-              </a>
+              <div className="grid grid-cols-2 gap-2">
+                <a
+                  href="tel:+919805607017"
+                  className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#dfe4dc] px-2.5 text-[11px] font-bold text-[#29443a] transition hover:bg-[#f4f4ee]"
+                >
+                  +91 98056 07017
+                </a>
+                <a
+                  href="tel:+918628840599"
+                  className="inline-flex min-h-10 items-center justify-center rounded-full border border-[#dfe4dc] px-2.5 text-[11px] font-bold text-[#29443a] transition hover:bg-[#f4f4ee]"
+                >
+                  +91 86288 40599
+                </a>
+              </div>
             </div>
           </div>
         </aside>

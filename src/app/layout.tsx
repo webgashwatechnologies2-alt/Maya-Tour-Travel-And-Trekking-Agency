@@ -5,6 +5,7 @@ import "./globals.css";
 import "./ditto.css";
 import { SITE_ORIGIN } from "../lib/site";
 import TripEnquiryPopup from "./components/trip-enquiry-popup";
+import WhatsAppChooser from "./components/whatsapp-chooser";
 
 export const metadata = {
     "metadataBase": new URL(SITE_ORIGIN || "http://localhost:3000"),
@@ -62,7 +63,8 @@ export default function RootLayout({ children }) {
                         children: "Skip to main content"
                     }),
                     children,
-                    _jsx(TripEnquiryPopup, {})
+                    _jsx(TripEnquiryPopup, {}),
+                    _jsx(WhatsAppChooser, {})
                 ]
             })
         ]

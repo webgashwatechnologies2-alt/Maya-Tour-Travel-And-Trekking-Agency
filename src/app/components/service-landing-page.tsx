@@ -238,12 +238,20 @@ export default function ServiceLandingPage({
                   ))}
                 </ul>
               </div>
-              <a
-                href="tel:+919805607017"
-                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#846b30] transition hover:text-[#173329]"
-              >
-                Prefer to call? +91 98056 07017 <span aria-hidden="true">→</span>
-              </a>
+              <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold text-[#846b30]">
+                <a
+                  href="tel:+919805607017"
+                  className="inline-flex items-center gap-2 transition hover:text-[#173329]"
+                >
+                  Prefer to call? +91 98056 07017 <span aria-hidden="true">→</span>
+                </a>
+                <a
+                  href="tel:+918628840599"
+                  className="inline-flex items-center gap-2 transition hover:text-[#173329]"
+                >
+                  +91 86288 40599 <span aria-hidden="true">→</span>
+                </a>
+              </div>
             </div>
             <BookingInquiryForm service={bookingType} />
           </div>
@@ -298,6 +306,12 @@ export default function ServiceLandingPage({
                 className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/35 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
               >
                 Call +91 98056 07017
+              </a>
+              <a
+                href="tel:+918628840599"
+                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/35 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              >
+                Call +91 86288 40599
               </a>
             </div>
           </div>

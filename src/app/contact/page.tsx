@@ -14,6 +14,8 @@ const contactOptions = [
     label: "Call our team",
     value: "+91 98056 07017",
     href: "tel:+919805607017",
+    secondaryValue: "+91 86288 40599",
+    secondaryHref: "tel:+918628840599",
     detail: "Speak with us about your travel plans.",
     icon: (
       <>
@@ -139,35 +141,54 @@ export default function ContactPage() {
         </section>
 
         <section aria-label="Contact Maya Tours" className="relative z-10 mx-auto -mt-8 grid max-w-7xl gap-3 px-5 sm:grid-cols-3 sm:px-8 lg:px-12">
-          {contactOptions.map((option) => (
-            <a
-              key={option.label}
-              href={option.href}
-              target={option.href.startsWith("https://") ? "_blank" : undefined}
-              rel={option.href.startsWith("https://") ? "noopener noreferrer" : undefined}
-              className="group rounded-2xl border border-[#e9e9df] bg-white p-5 shadow-[0_12px_35px_rgba(16,45,34,0.07)] transition hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(16,45,34,0.12)] sm:p-6"
-            >
-              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] transition group-hover:bg-[#c9a84c] group-hover:text-white">
-                <svg
-                  viewBox="0 0 24 24"
-                  className="h-5 w-5"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.7"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  {option.icon}
-                </svg>
-              </span>
-              <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#a88639]">
-                {option.label}
-              </p>
-              <p className="mt-1 break-words text-base font-semibold text-[#173329]">{option.value}</p>
-              <p className="mt-1 text-sm leading-6 text-[#68766e]">{option.detail}</p>
-            </a>
-          ))}
+          {contactOptions.map((option) => {
+            const cardClass = "group rounded-2xl border border-[#e9e9df] bg-white p-5 shadow-[0_12px_35px_rgba(16,45,34,0.07)] transition hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(16,45,34,0.12)] sm:p-6";
+            const cardBody = (
+              <>
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] transition group-hover:bg-[#c9a84c] group-hover:text-white">
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-5 w-5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.7"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    {option.icon}
+                  </svg>
+                </span>
+                <p className="mt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#a88639]">
+                  {option.label}
+                </p>
+                {"secondaryHref" in option && option.secondaryHref ? (
+                  <div className="mt-1 flex flex-col gap-0.5 text-base font-semibold text-[#173329]">
+                    <a href={option.href} className="hover:text-[#846b30]">{option.value}</a>
+                    <a href={option.secondaryHref} className="hover:text-[#846b30]">{option.secondaryValue}</a>
+                  </div>
+                ) : (
+                  <p className="mt-1 break-words text-base font-semibold text-[#173329]">{option.value}</p>
+                )}
+                <p className="mt-1 text-sm leading-6 text-[#68766e]">{option.detail}</p>
+              </>
+            );
+            return "secondaryHref" in option && option.secondaryHref ? (
+              <div key={option.label} className={cardClass}>
+                {cardBody}
+              </div>
+            ) : (
+              <a
+                key={option.label}
+                href={option.href}
+                target={option.href.startsWith("https://") ? "_blank" : undefined}
+                rel={option.href.startsWith("https://") ? "noopener noreferrer" : undefined}
+                className={cardClass}
+              >
+                {cardBody}
+              </a>
+            );
+          })}
         </section>
 
         <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
@@ -208,6 +229,10 @@ export default function ContactPage() {
                   Call us at{" "}
                   <a href="tel:+919805607017" className="font-semibold text-[#846b30] hover:text-[#173329]">
                     +91 98056 07017
+                  </a>{" "}
+                  or{" "}
+                  <a href="tel:+918628840599" className="font-semibold text-[#846b30] hover:text-[#173329]">
+                    +91 86288 40599
                   </a>{" "}
                   or email{" "}
                   <a href="mailto:info@mayatourtravelandtrekkingagency.com" className="font-semibold text-[#846b30] hover:text-[#173329]">
