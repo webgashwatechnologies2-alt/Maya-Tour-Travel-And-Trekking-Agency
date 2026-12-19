@@ -183,7 +183,7 @@ const DISTRICT_PLACES: Record<string, DistrictPlace[]> = {
 
 export default function HimachalAtlas() {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
-  const [selectedId, setSelectedId] = useState<string | null>("chamba");
+  const [selectedId, setSelectedId] = useState<string | null>("lahaul-spiti");
 
   const activeId = hoveredId ?? selectedId;
   const activeDistrict = DISTRICTS.find((d) => d.id === activeId) ?? null;

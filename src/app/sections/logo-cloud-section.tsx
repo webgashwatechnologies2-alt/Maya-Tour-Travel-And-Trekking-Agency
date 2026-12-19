@@ -15,108 +15,187 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
     <section className="block py-[1.3125rem] px-7 bg-background max-md:p-4 md:max-lg:p-6 2xl:py-[22.5px] 2xl:px-7.5">
       <div className="block max-w-400 px-[1.3125rem] mx-auto max-md:px-4 md:max-lg:px-6 2xl:px-[22.5px]">
         <div className="block">
-          <section className="block py-[1.3125rem] px-7 overflow-hidden bg-background max-md:p-4 md:max-lg:p-6 2xl:py-[22.5px] 2xl:px-7.5">
-            <div className="block max-w-400 px-[1.3125rem] max-md:px-4 md:max-lg:px-6 2xl:px-[22.5px]">
-              <div className="block mb-14 max-md:mb-12 md:max-lg:mb-16 2xl:mb-15">
-                <span className="block mb-3.5 text-primary text-[0.5625rem] font-bold leading-[0.8125rem] tracking-[0.87px] uppercase max-lg:mb-4 max-lg:text-[0.625rem] max-lg:leading-[0.9375rem] max-lg:tracking-[0.99px] 2xl:mb-[0.9375rem] 2xl:leading-3.5 2xl:tracking-[0.93px]">
-                  {"TREK & EXPEDITION STUDIO"}
+          <section className="block py-6 overflow-hidden bg-background">
+            <div className="block">
+              <div className="mb-10 sm:mb-12">
+                <span className="inline-flex items-center gap-2 text-[11px] font-bold leading-4 tracking-[0.18em] uppercase text-[#a88639]">
+                  TREK &amp; EXPEDITION STUDIO
                 </span>
-                <h2 className="mt-3 font-body text-2xl font-semibold leading-tight text-[#164033] sm:text-3xl lg:text-4xl" data-component="heading">
-                  {"Himachal trails, mountain memories. "}
+                <h2 className="mt-2.5 font-body text-2xl font-semibold leading-tight tracking-tight text-[#164033] sm:text-3xl lg:text-4xl" data-component="heading">
+                  Himachal trails, mountain memories.
                 </h2>
-                <p className="block mt-[1.3125rem] leading-[1.4375rem] max-w-[31.5rem] max-lg:mt-6 max-lg:text-base max-lg:leading-6.5 max-lg:max-w-xl 2xl:mt-[22.5px] 2xl:text-[0.9375rem] 2xl:leading-[1.5rem] 2xl:max-w-[33.75rem]">
+                <p className="mt-3 max-w-2xl text-sm leading-6 text-[#5d6b64] sm:text-base sm:leading-7">
                   Explore guided treks across Shimla, Kinnaur, Spiti, Kullu Manali, Chamba, Lahul and the Dhauladhar mountains.
                 </p>
               </div>
-              <div className="grid gap-[2.1875rem] grid-cols-2 max-lg:gap-10 max-lg:grid-cols-1 2xl:gap-[37.5px]">
+
+              <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10">
+                {/* Left Column: Signature Treks */}
                 <div className="flex min-w-0 flex-col">
-                  <div className="border-b border-solid border-b-border flex min-w-0 pb-3.5 justify-between items-center max-lg:pb-4 2xl:pb-[0.9375rem]">
-                    <h3 className="block min-w-0 text-color-003 font-body text-[1.3125rem] font-semibold leading-7 max-lg:text-2xl max-lg:leading-8 2xl:text-[1.4375rem] 2xl:leading-7.5" data-component="heading">
+                  <div className="flex min-w-0 items-center justify-between border-b border-[#dfe3d9] pb-3.5">
+                    <h3 className="font-body text-xl font-semibold tracking-tight text-[#173329] sm:text-2xl" data-component="heading">
                       Signature Treks
                     </h3>
-                    <a className="block min-w-0 text-primary text-[0.5rem] font-bold leading-[0.8125rem] tracking-[0.84px] uppercase cursor-pointer max-lg:text-[0.625rem] max-lg:leading-[0.875rem] max-lg:tracking-[0.96px] 2xl:text-[0.5625rem] 2xl:leading-[0.875rem] 2xl:tracking-[0.9px] hover:text-color-019 hover:outline-color-019 hover:[text-decoration-color:var(--color-019)]" data-component="link" href="/treks">
-                      View All Treks
+                    <a
+                      className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.14em] uppercase text-[#a88639] transition hover:text-[#164033]"
+                      data-component="link"
+                      href="/treks"
+                    >
+                      View All Treks <span aria-hidden="true">→</span>
                     </a>
                   </div>
-                  <div className="grid min-w-0 mt-[1.3125rem] flex-1 gap-[17.5px] grid-cols-1 max-lg:mt-6 max-lg:gap-5 2xl:mt-[22.5px] 2xl:gap-[1.175rem]">
-                    <a className="border border-solid border-accent grid rounded-[10.5px] overflow-hidden bg-color-001 shadow-[var(--clr-1)_0px_0px_0px_0px,var(--clr-1)_0px_0px_0px_0px,var(--clr-8)_0px_1px_2px_0px] cursor-pointer grid-cols-[1fr_1.857fr] h-full max-md:block max-lg:rounded-xl max-md:grid-cols-[initial] 2xl:rounded-[11.3px]" data-component="link" href="/treks/churdhar-trek">
-                      <div className="h-full min-h-[226.1px] block relative min-w-0 overflow-hidden max-md:h-48 max-md:min-h-[12rem] md:max-lg:min-h-[11.2625rem] 2xl:min-h-[15.1rem]">
-                        <img className="w-full block absolute top-0 left-0 max-w-full overflow-clip object-cover align-middle h-full" data-component="image" alt="Churdhar Trek" src="/assets/cloned/images/churdhar.webp" />
-                        <div className="h-full block absolute top-0 inset-x-0" style={{ backgroundImage: "linear-gradient(to top, var(--clr-16), var(--clr-1), var(--clr-1))" }} />
+
+                  <div className="mt-6 grid flex-1 grid-cols-1 gap-5">
+                    <a
+                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c9a84c]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
+                      data-component="link"
+                      href="/treks/churdhar-trek"
+                    >
+                      <div className="relative min-h-[13rem] overflow-hidden sm:min-h-full">
+                        <img
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          data-component="image"
+                          alt="Churdhar Trek"
+                          src="/assets/cloned/images/churdhar.webp"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#0e2920]/60 via-transparent to-transparent" />
+                        <span className="absolute bottom-3 left-3 inline-flex items-center rounded-full bg-white/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.1em] text-[#173329] backdrop-blur-sm">
+                          2–3 Days · 3,647m
+                        </span>
                       </div>
-                      <div className="block min-w-0 p-[17.5px] max-md:p-4 md:max-lg:p-5 2xl:p-[1.175rem]">
-                        <p className="block mb-[3.5px] text-[0.5rem] font-bold leading-[0.75rem] tracking-[2.31px] uppercase max-lg:mb-1 max-lg:text-[0.5625rem] max-lg:leading-[0.8125rem] max-lg:tracking-[2.64px] 2xl:mb-1 2xl:tracking-[2.48px]">Shimla, Himachal Pradesh</p>
-                        <h4 className="block mb-[3.5px] font-body text-lg font-semibold leading-[1.5625rem] max-lg:mb-1 max-lg:text-xl max-lg:leading-7 2xl:mb-1 2xl:text-[1.1875rem] 2xl:leading-[1.625rem]" data-component="heading">Churdhar Trek</h4>
-                        <p className="mb-[10.5px] text-[0.6875rem] leading-[1.0625rem] max-lg:mb-3 max-lg:text-xs max-lg:leading-[1.25rem] 2xl:mb-[11.3px] 2xl:leading-[1.125rem]">A breathtaking Himalayan summit trail offering sweeping panoramic views of majestic snow-capped peaks, pristine alpine landscapes, and sacred mountain surroundings. Experience the beauty of untouched nature as the trail winds through rugged terrain, peaceful valleys, and awe-inspiring high-altitude scenery, creating an unforgettable adventure in the heart of the Himalayas.</p>
-                        <div className="flex items-center gap-[10.5px] max-lg:gap-3 2xl:gap-[11.3px]">
-                          <div style={{backgroundColor: '#BD8732'}} className="h-[2.1875rem] min-h-[2.1875rem] flex min-w-0 py-[0.4375rem] px-3.5 rounded-full justify-center items-center gap-[0.4375rem] text-color-001 text-[0.5rem] font-bold leading-[0.75rem] tracking-[0.39px] uppercase bg-color-006 max-lg:h-10 max-lg:min-h-10 max-lg:py-2 max-lg:px-4 max-lg:gap-2 max-lg:text-[0.5625rem] max-lg:leading-[0.8125rem] max-lg:tracking-[0.44px] 2xl:h-[37.5px] 2xl:min-h-[37.5px] 2xl:py-[7.5px] 2xl:px-[0.9375rem] 2xl:gap-[7.5px] 2xl:tracking-[0.41px] hover:bg-primary">
+                      <div className="flex min-w-0 flex-col justify-between p-5 sm:p-6">
+                        <div>
+                          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#a88639]">
+                            Shimla, Himachal Pradesh
+                          </p>
+                          <h4 className="mt-1.5 font-body text-xl font-semibold leading-snug text-[#173329]" data-component="heading">
+                            Churdhar Trek
+                          </h4>
+                          <p className="mt-2.5 line-clamp-3 text-xs leading-5 text-[#5d6b64] sm:text-[13px] sm:leading-[1.35rem]">
+                            A breathtaking Himalayan summit trail offering sweeping panoramic views of majestic snow-capped peaks, pristine alpine landscapes, and sacred mountain surroundings. Experience the beauty of untouched nature as the trail winds through rugged terrain and peaceful valleys.
+                          </p>
+                        </div>
+                        <div className="mt-4 flex items-center justify-between border-t border-[#eef0e9] pt-3.5">
+                          <span className="text-[11px] font-semibold text-[#68766e]">Summit Trail</span>
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#BD8732]">
                             <Icon11 /> View Details
-                          </div>
+                          </span>
                         </div>
                       </div>
                     </a>
-                    <a className="block" data-component="link" href="/treks/triund-trek">
-                      <div className="border border-solid border-accent grid rounded-[10.5px] overflow-hidden bg-color-001 shadow-[var(--clr-1)_0px_0px_0px_0px,var(--clr-1)_0px_0px_0px_0px,var(--clr-8)_0px_1px_2px_0px] cursor-pointer grid-cols-[1fr_1.857fr] max-md:block max-lg:rounded-xl max-md:grid-cols-[initial] 2xl:rounded-[11.3px]">
-                        <div className="h-full min-h-[15.2rem] block relative min-w-0 overflow-hidden max-md:h-48 max-md:min-h-[12rem] md:max-lg:min-h-[11.2625rem] 2xl:min-h-[15.1rem]">
-                          <img className="w-full block absolute top-0 left-0 max-w-full overflow-clip object-cover align-middle h-full" data-component="image" alt="Triund Trek" src="/assets/cloned/images/triund-trek-backpacking.webp" />
-                          <div className="h-full block absolute top-0 inset-x-0" style={{ backgroundImage: "linear-gradient(to top, var(--clr-16), var(--clr-1), var(--clr-1))" }} />
+
+                    <a
+                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c9a84c]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
+                      data-component="link"
+                      href="/treks/triund-trek"
+                    >
+                      <div className="relative min-h-[13rem] overflow-hidden sm:min-h-full">
+                        <img
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          data-component="image"
+                          alt="Triund Trek"
+                          src="/assets/cloned/images/triund-trek-backpacking.webp"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#0e2920]/60 via-transparent to-transparent" />
+                        <span className="absolute bottom-3 left-3 inline-flex items-center rounded-full bg-white/90 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.1em] text-[#173329] backdrop-blur-sm">
+                          1–2 Days · 2,850m
+                        </span>
+                      </div>
+                      <div className="flex min-w-0 flex-col justify-between p-5 sm:p-6">
+                        <div>
+                          <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#a88639]">
+                            Dharamshala, Dhauladhar
+                          </p>
+                          <h4 className="mt-1.5 font-body text-xl font-semibold leading-snug text-[#173329]" data-component="heading">
+                            Triund Trek
+                          </h4>
+                          <p className="mt-2.5 line-clamp-3 text-xs leading-5 text-[#5d6b64] sm:text-[13px] sm:leading-[1.35rem]">
+                            A scenic and beginner-friendly ridge trek offering breathtaking panoramic views of the majestic Dhauladhar mountain range. Perfect for first-time trekkers, winding through oak forests, lush meadows, and peaceful ridgelines.
+                          </p>
                         </div>
-                        <div className="block min-w-0 p-[17.5px] max-md:p-4 md:max-lg:p-5 2xl:p-[1.175rem]">
-                          <p className="block mb-[3.5px] text-[0.5rem] font-bold leading-[0.75rem] tracking-[2.31px] uppercase max-lg:mb-1 max-lg:text-[0.5625rem] max-lg:leading-[0.8125rem] max-lg:tracking-[2.64px] 2xl:mb-1 2xl:tracking-[2.48px]">Dharamshala, Dhauladhar</p>
-                          <h4 className="block mb-[3.5px] font-body text-lg font-semibold leading-[1.5625rem] max-lg:mb-1 max-lg:text-xl max-lg:leading-7 2xl:mb-1 2xl:text-[1.1875rem] 2xl:leading-[1.625rem]" data-component="heading">Triund Trek</h4>
-                          <p className="mb-[10.5px] text-[0.6875rem] leading-[1.0625rem] max-lg:mb-3 max-lg:text-xs max-lg:leading-[1.25rem] 2xl:mb-[11.3px] 2xl:leading-[1.125rem]">A scenic and beginner-friendly ridge trek offering breathtaking panoramic views of the majestic Dhauladhar mountain range. Perfect for first-time trekkers, this trail takes you through beautiful mountain landscapes, lush green meadows, and peaceful surroundings, providing an unforgettable Himalayan trekking experience without demanding technical climbing skills.</p>
-                          <div className="flex items-center gap-[10.5px] max-lg:gap-3 2xl:gap-[11.3px]">
-                            <div style={{backgroundColor: '#BD8732'}} className="h-[2.1875rem] min-h-[2.1875rem] flex min-w-0 py-[0.4375rem] px-3.5 rounded-full justify-center items-center gap-[0.4375rem] text-color-001 text-[0.5rem] font-bold leading-[0.75rem] tracking-[0.39px] uppercase bg-color-006 max-lg:h-10 max-lg:min-h-10 max-lg:py-2 max-lg:px-4 max-lg:gap-2 max-lg:text-[0.5625rem] max-lg:leading-[0.8125rem] max-lg:tracking-[0.44px] 2xl:h-[37.5px] 2xl:min-h-[37.5px] 2xl:py-[7.5px] 2xl:px-[0.9375rem] 2xl:gap-[7.5px] 2xl:tracking-[0.41px] hover:bg-primary">
-                              <Icon11 /> View Details
-                            </div>
-                          </div>
+                        <div className="mt-4 flex items-center justify-between border-t border-[#eef0e9] pt-3.5">
+                          <span className="text-[11px] font-semibold text-[#68766e]">Beginner Friendly</span>
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#BD8732]">
+                            <Icon11 /> View Details
+                          </span>
                         </div>
                       </div>
                     </a>
                   </div>
                 </div>
+
+                {/* Right Column: Trek Regions */}
                 <div className="flex min-w-0 flex-col">
-                  <div className="border-b border-solid border-b-border flex min-w-0 pb-3.5 justify-between items-center max-lg:pb-4 2xl:pb-[0.9375rem]">
-                    <h3 className="block min-w-0 text-color-003 font-body text-[1.3125rem] font-semibold leading-7 max-lg:text-2xl max-lg:leading-8 2xl:text-[1.4375rem] 2xl:leading-7.5" data-component="heading">
+                  <div className="flex min-w-0 items-center justify-between border-b border-[#dfe3d9] pb-3.5">
+                    <h3 className="font-body text-xl font-semibold tracking-tight text-[#173329] sm:text-2xl" data-component="heading">
                       Trek Regions
                     </h3>
-                    <a className="block min-w-0 text-primary text-[0.5rem] font-bold leading-[0.8125rem] tracking-[0.84px] uppercase cursor-pointer max-lg:text-[0.625rem] max-lg:leading-[0.875rem] max-lg:tracking-[0.96px] 2xl:text-[0.5625rem] 2xl:leading-[0.875rem] 2xl:tracking-[0.9px] hover:text-color-019 hover:outline-color-019 hover:[text-decoration-color:var(--color-019)]" data-component="link" href="/treks">
-                      Explore Trails
+                    <a
+                      className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.14em] uppercase text-[#a88639] transition hover:text-[#164033]"
+                      data-component="link"
+                      href="/treks"
+                    >
+                      Explore Trails <span aria-hidden="true">→</span>
                     </a>
                   </div>
-                  <div className="border border-solid border-accent flex min-w-0 mt-[1.3125rem] p-[2.1875rem] rounded-[10.5px] flex-col flex-1 bg-color-001 shadow-[var(--clr-1)_0px_0px_0px_0px,var(--clr-1)_0px_0px_0px_0px,var(--clr-8)_0px_1px_2px_0px] max-lg:mt-6 max-md:p-8 max-lg:rounded-xl md:max-lg:p-10 2xl:mt-[22.5px] 2xl:p-[37.5px] 2xl:rounded-[11.3px]">
-                    <div className="flex min-w-0 mb-7 items-center gap-3.5 max-lg:mb-8 max-lg:gap-4 2xl:mb-7.5 2xl:gap-[0.9375rem]">
-                      <div className="border border-solid border-border flex min-w-0 rounded-[14px] justify-center items-center text-primary w-[2.625rem] h-[2.625rem] max-lg:rounded-2xl max-md:w-[40.45px] max-lg:h-12 md:max-lg:w-12 2xl:rounded-[15px] 2xl:w-[2.8125rem] 2xl:h-[2.8125rem]">
-                        <Icon12 />
-                      </div>
-                      <div className="block min-w-0">
-                        <h4 className="block font-body text-lg font-semibold leading-[1.5625rem] max-lg:text-xl max-lg:leading-7 2xl:text-[1.1875rem] 2xl:leading-[1.625rem]" data-component="heading">Himachal Trek Desk</h4>
-                        <p className="block text-[0.5rem] font-bold leading-[0.75rem] tracking-[1.54px] uppercase max-lg:text-[0.5625rem] max-lg:leading-[0.8125rem] max-lg:tracking-[1.76px] 2xl:tracking-[1.65px]">Serving every mountain region</p>
-                      </div>
-                    </div>
-                    <div className="block min-w-0 mb-7 max-lg:mb-8 2xl:mb-7.5">
-                      {[
-                        ["Shimla & Kinnaur", "Churdhar, Rupin Pass, Yulla Kanda"],
-                        ["Kullu Manali & Lahul", "Beas Kund, Bhrigu Lake, Kang-la"],
-                        ["Spiti & Dhauladhar", "Parang-la, Triund, Kareri Lake"],
-                      ].map(([title, detail]) => (
-                        <div className="border-b border-solid border-b-border flex min-w-0 mb-[10.5px] pb-[10.5px] items-center gap-[10.5px] max-lg:mb-3 max-lg:pb-3 max-lg:gap-3 2xl:mb-[11.3px] 2xl:pb-[11.3px] 2xl:gap-[11.3px]" key={title}>
+
+                  <div className="mt-6 flex flex-1 flex-col justify-between rounded-2xl border border-[#dfe3d9] bg-white p-6 shadow-[0_8px_24px_rgba(22,64,51,0.05)] sm:p-8">
+                    <div>
+                      <div className="flex items-center gap-4 border-b border-[#eef0e9] pb-5">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32]">
                           <Icon12 />
-                          <div className="block min-w-0">
-                            <p className="block font-body text-[0.6875rem] font-semibold leading-[1.0625rem] max-lg:text-xs max-lg:leading-[1.25rem] 2xl:text-[0.75rem] 2xl:leading-[1.125rem]">{title}</p>
-                            <p className="block text-[0.5625rem] leading-[0.8125rem] text-muted-foreground max-lg:text-[0.625rem] max-lg:leading-[0.9375rem] 2xl:text-[0.625rem] 2xl:leading-[0.9375rem]">{detail}</p>
-                          </div>
                         </div>
-                      ))}
+                        <div className="min-w-0">
+                          <h4 className="font-body text-xl font-semibold leading-snug text-[#173329]" data-component="heading">
+                            Himachal Trek Desk
+                          </h4>
+                          <p className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-[#a88639]">
+                            Serving every mountain region
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="mt-4 divide-y divide-[#eef0e9]">
+                        {[
+                          ["Shimla & Kinnaur", "Churdhar, Rupin Pass, Yulla Kanda"],
+                          ["Kullu Manali & Lahul", "Beas Kund, Bhrigu Lake, Kang-la"],
+                          ["Spiti & Dhauladhar", "Parang-la, Triund, Kareri Lake"],
+                        ].map(([title, detail]) => (
+                          <a
+                            href="/treks"
+                            key={title}
+                            className="group flex items-center justify-between gap-3 rounded-xl px-2 py-3.5 transition hover:bg-[#f7f7f3]"
+                          >
+                            <div className="flex min-w-0 items-center gap-3.5">
+                              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f4f1e6]/70 text-[#9d7d32] transition group-hover:bg-[#164033] group-hover:text-white">
+                                <Icon12 />
+                              </span>
+                              <div className="min-w-0">
+                                <p className="font-body text-sm font-semibold text-[#173329]">{title}</p>
+                                <p className="mt-0.5 truncate text-xs text-[#68766e]">{detail}</p>
+                              </div>
+                            </div>
+                            <span className="text-sm font-semibold text-[#a88639] transition-transform group-hover:translate-x-0.5" aria-hidden="true">
+                              →
+                            </span>
+                          </a>
+                        ))}
+                      </div>
                     </div>
-                    <div className="border border-solid border-border block min-w-0 mb-7 p-[1.3125rem] rounded-[14px] italic max-lg:mb-8 max-lg:p-6 max-lg:rounded-2xl 2xl:mb-7.5 2xl:p-[22.5px] 2xl:rounded-[15px]">
-                      <p className="block text-[0.6875rem] leading-[1.0625rem] max-lg:text-xs max-lg:leading-[1.25rem] 2xl:leading-[1.125rem]">
-                        "Choose a route by region, season and experience level. Our local trek team will help plan the right Himalayan itinerary."
-                      </p>
+
+                    <div className="mt-6 space-y-5">
+                      <blockquote className="rounded-r-xl border-l-2 border-[#BD8732] bg-[#f7f7f3] px-4 py-3.5 text-xs italic leading-5 text-[#526058] sm:text-[13px] sm:leading-6">
+                        &ldquo;Choose a route by region, season and experience level. Our local trek team will help plan the right Himalayan itinerary.&rdquo;
+                      </blockquote>
+
+                      <a
+                        className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#164033] px-6 text-xs font-bold uppercase tracking-[0.1em] text-white shadow-sm transition hover:bg-[#BD8732]"
+                        data-component="button"
+                        href="https://wa.me/919805607017?text=Hi%2C%20please%20help%20me%20choose%20a%20Himachal%20trek."
+                      >
+                        <Icon13 /> Ask About a Trek
+                      </a>
                     </div>
-                    <a className="h-11 min-h-[2.1875rem] flex min-w-0 py-3.5 px-[17.5px] rounded-full justify-center items-center gap-[0.4375rem] text-background text-[0.625rem] font-bold leading-[0.875rem] tracking-[0.48px] uppercase bg-primary cursor-pointer w-full max-md:h-[4.0375rem] max-lg:min-h-10 max-lg:py-4 max-lg:px-5 max-lg:gap-2 max-lg:text-[0.6875rem] max-lg:leading-[1rem] max-lg:tracking-[0.54px] md:max-lg:h-[48.3px] 2xl:h-11.5 2xl:min-h-[37.5px] 2xl:py-[0.9375rem] 2xl:px-[1.175rem] 2xl:gap-[7.5px] 2xl:leading-[0.9375rem] 2xl:tracking-[0.51px] hover:bg-clr-32" data-component="button" href="https://wa.me/919805607017?text=Hi%2C%20please%20help%20me%20choose%20a%20Himachal%20trek.">
-                      <Icon13 /> Ask About a Trek
-                    </a>
                   </div>
                 </div>
               </div>

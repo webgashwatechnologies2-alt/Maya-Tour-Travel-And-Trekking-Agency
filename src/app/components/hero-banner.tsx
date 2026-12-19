@@ -58,6 +58,9 @@ const heroImageClass =
 export default function HeroBanner() {
   const [activeIndex, setActiveIndex] = useState(0);
   const activeSlide = slides[activeIndex];
+  const titleWords = activeSlide.title.trim().split(/\s+/);
+  const lastWord = titleWords.pop() ?? "";
+  const leadingTitle = titleWords.join(" ");
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -100,7 +103,8 @@ export default function HeroBanner() {
           <div className="h-49 min-h-49 flex pb-[0.4375rem] flex-col justify-end max-md:h-[292.5px] max-md:min-h-64 max-lg:pb-2 md:max-lg:h-56 md:max-lg:min-h-56 2xl:h-52.5 2xl:min-h-52.5 2xl:pb-[7.5px]">
             <div className="block min-w-0 pt-7 text-white transform-[none] pointer-events-none max-md:opacity-100 max-md:pt-6 max-md:transform-[matrix(1,0,0,1,0,-11.2584)] md:max-lg:pt-8 2xl:pt-7.5">
               <h1 className="block font-body text-[3.3125rem] font-semibold leading-[3.3125rem] tracking-[-1.31px] [filter:drop-shadow(var(--color-017)_0px_4px_3px)_drop-shadow(var(--clr-8)_0px_2px_2px)] pointer-events-none max-w-[49rem] max-md:text-3xl max-md:leading-9 max-md:tracking-[-0.75px] max-lg:max-w-4xl md:max-lg:text-5xl md:max-lg:leading-12 md:max-lg:tracking-[-1.2px] 2xl:text-[3.5rem] 2xl:leading-[3.5rem] 2xl:tracking-[-1.41px] 2xl:max-w-[52.5rem]">
-                {activeSlide.title}
+                {leadingTitle ? `${leadingTitle} ` : ""}
+                <span className="hero-accent-script">{lastWord}</span>
               </h1>
               <p className="block mt-[1.3125rem] text-white/90 [filter:drop-shadow(var(--color-017)_0px_1px_2px)_drop-shadow(var(--clr-8)_0px_1px_1px)] pointer-events-none max-w-[36.75rem] max-md:mt-4 max-md:text-white max-md:leading-[1.4375rem] max-lg:max-w-2xl md:max-lg:mt-6 md:max-lg:text-base md:max-lg:leading-6 2xl:mt-[22.5px] 2xl:text-[0.9375rem] 2xl:leading-[1.4375rem] 2xl:max-w-[39.375rem]">
                 {activeSlide.description}

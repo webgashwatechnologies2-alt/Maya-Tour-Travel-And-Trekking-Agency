@@ -1,6 +1,7 @@
 import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
 import DittoMotion from "./ditto/DittoMotion";
 import HeroBanner from "./components/hero-banner";
+import LatestTicker from "./components/latest-ticker";
 import TravelDeals from "./components/travel-deals";
 import FeaturedTrekCollection from "./components/featured-trek-collection";
 import ScrollHeader from "./components/scroll-header";
@@ -230,6 +231,7 @@ export default function Page() {
                 className: "min-h-screen block relative max-w-full overflow-x-clip bg-background",
                 children: [
                   _jsx(HeroBanner, {}),
+                  _jsx(LatestTicker, {}),
                   _jsx(TravelDeals, {}),
                   _jsx("div", {
                     className: "block",

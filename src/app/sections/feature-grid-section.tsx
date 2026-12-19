@@ -55,30 +55,27 @@ export default function FeatureGridSection({
             </p>
           </div>
         </div>
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">
           {features.map((item) => (
-            <div
-              key={item.title}
-              className="min-w-0 transition-transform duration-500 hover:-translate-y-1"
-            >
+            <div key={item.title} className="min-w-0 h-full">
               <FeatureCard2 d={item} />
             </div>
           ))}
         </div>
-        <div className="relative mt-12 overflow-hidden rounded-2xl border border-[#d7b25d]/25 bg-white/[0.045] px-6 py-7 backdrop-blur-sm sm:mt-16 sm:px-9 sm:py-9">
-          <div className="pointer-events-none absolute -right-10 -top-24 h-64 w-64 rounded-full bg-[#d7b25d]/[0.07] blur-3xl" />
+        <div className="relative mt-12 overflow-hidden rounded-2xl border border-[#d7b25d]/30 bg-gradient-to-r from-white/[0.06] via-white/[0.03] to-[#d7b25d]/[0.08] px-6 py-7 backdrop-blur-md sm:mt-14 sm:px-9 sm:py-8">
+          <div className="pointer-events-none absolute -right-10 -top-24 h-64 w-64 rounded-full bg-[#d7b25d]/[0.09] blur-3xl" />
           <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div className="max-w-xl">
-              <div className="mb-3 flex items-center gap-2">
+              <div className="mb-2.5 flex items-center gap-2.5">
                 <span className="h-px w-7 bg-[#d7b25d]" />
-                <span className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#d7b25d]">
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#e2c77f]">
                   Your story, your journey
                 </span>
               </div>
-              <h3 className="font-body text-xl font-semibold text-white sm:text-2xl">
+              <h3 className="font-body text-xl font-semibold tracking-tight text-white sm:text-2xl">
                 Every love story deserves a beautiful escape.
               </h3>
-              <p className="mt-2 text-xs leading-6 text-white/50 sm:text-sm">
+              <p className="mt-2 text-sm leading-6 text-white/70">
                 Custom itineraries, meaningful experiences and unforgettable
                 moments crafted around you.
               </p>
@@ -86,7 +83,7 @@ export default function FeatureGridSection({
             <a
               href="#honeymoon-title"
               data-component="button"
-              className="group inline-flex w-fit shrink-0 items-center justify-center gap-4 rounded-full bg-[#d7b25d] px-6 py-4 text-[10px] font-extrabold uppercase tracking-[0.13em] text-[#153f32] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl sm:px-8"
+              className="group inline-flex w-fit shrink-0 items-center justify-center gap-3 rounded-full bg-[#d7b25d] px-7 py-3.5 text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#10241f] shadow-lg shadow-black/15 transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-xl"
             >
               Explore Honeymoon Collection
               <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -96,10 +93,10 @@ export default function FeatureGridSection({
           </div>
         </div>
         <div className="mt-7 flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
-          <p className="text-[9px] font-semibold uppercase tracking-[0.18em] text-white/35">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-white/55">
             Thoughtfully curated escapes for two
           </p>
-          <div className="flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.18em] text-white/35">
+          <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/55">
             <span className="h-1.5 w-1.5 rounded-full bg-[#d7b25d]" />
             Custom itineraries crafted around your pace
           </div>

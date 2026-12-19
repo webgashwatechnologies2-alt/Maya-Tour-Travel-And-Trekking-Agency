@@ -161,6 +161,21 @@ const TREK_REGIONS: {
         { name: "Ghepan Lake Trek", slug: "ghepan-lake-trek" },
       ],
     },
+    {
+      region: "Winter Treks",
+      treks: [
+        {
+          name: "Triund Snowline LacaGot Winter Trek (Lahesh Cave)",
+          slug: "triund-snowline-lacagot-winter-trek-lahesh-cave",
+          badge: "season",
+        },
+        {
+          name: "Lambri Pass Winter Trek",
+          slug: "lambri-pass-winter-trek",
+          badge: "season",
+        },
+      ],
+    },
   ];
 
 const BADGE_STYLES: Record<Badge, string> = {
@@ -173,13 +188,13 @@ const BADGE_STYLES: Record<Badge, string> = {
 const TREK_COLUMNS: string[][] = [
   ["Shimla", "Kinnaur", "Spiti"],
   ["Kullu Manali", "Chamba"],
-  ["Dharamshala / Dhauladhar", "Lahul"],
+  ["Dharamshala / Dhauladhar", "Lahul", "Winter Treks"],
 ];
 const TREK_COLUMNS_COMPACT: string[][] = [
   ["Shimla", "Kinnaur"],
   ["Spiti"],
   ["Kullu Manali"],
-  ["Chamba", "Dharamshala / Dhauladhar", "Lahul"],
+  ["Chamba", "Dharamshala / Dhauladhar", "Lahul", "Winter Treks"],
 ];
 
 const TOTAL_TREKS = TREK_REGIONS.reduce(
@@ -664,18 +679,59 @@ export default function SiteHeader({
           data-scrolled={isScrolled}
         >
           <a
-            className="flex min-w-0 items-center shrink-0 cursor-pointer gap-3"
+            className="group flex min-w-0 items-center shrink-0 cursor-pointer gap-2.5 sm:gap-3"
             href="/"
-            aria-current="page"
+            aria-label="Maya Tour Travel and Trekking Agency — Home"
+            aria-current={pathname === "/" ? "page" : undefined}
           >
             <img
-              className="w-auto block min-w-0 max-w-full overflow-clip object-contain aspect-[auto_180/74] align-middle h-14 max-md:h-11 md:max-lg:h-[3.75rem] 2xl:h-14"
+              className={`h-11 w-auto shrink-0 object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-12 lg:h-[58px] ${
+                isScrolled || isForceWhite
+                  ? "drop-shadow-[0_1px_3px_rgba(26,73,58,0.18)]"
+                  : "drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]"
+              }`}
               alt="Maya Tour Travel and Trekking Agency Logo"
               height="120"
               src="/assets/cloned/images/mayatourslogo.png"
-              width="250"
-              style={{ borderRadius: "4px", height: "75px" }}
+              width="120"
             />
+            <span
+              aria-hidden="true"
+              className={`hidden h-8 w-px shrink-0 transition-colors duration-300 sm:block ${
+                isScrolled || isForceWhite
+                  ? "bg-[#BD8732]/50"
+                  : "bg-[#e7c576]/60"
+              }`}
+            />
+            <span className="flex min-w-0 flex-col justify-center leading-none">
+              <span
+                className={`whitespace-nowrap text-[15px] font-bold uppercase tracking-[0.1em] transition-colors duration-300 sm:text-[18px] lg:text-[19px] ${
+                  isScrolled || isForceWhite
+                    ? "text-[#1A493A]"
+                    : "text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]"
+                }`}
+              >
+                Maya{" "}
+                <span
+                  className={
+                    isScrolled || isForceWhite
+                      ? "text-[#BD8732]"
+                      : "text-[#f0ca78]"
+                  }
+                >
+                  Tours
+                </span>
+              </span>
+              <span
+                className={`mt-1 whitespace-nowrap text-[7.5px] font-semibold uppercase tracking-[0.16em] transition-colors duration-300 sm:text-[8.5px] sm:tracking-[0.19em] ${
+                  isScrolled || isForceWhite
+                    ? "text-[#58675f]"
+                    : "text-white/90 drop-shadow-[0_1px_4px_rgba(0,0,0,0.45)]"
+                }`}
+              >
+                Tour, Travel &amp; Trekking
+              </span>
+            </span>
           </a>
           <img
             src="/assets/cloned/images/himachal-tourism-logo.webp"

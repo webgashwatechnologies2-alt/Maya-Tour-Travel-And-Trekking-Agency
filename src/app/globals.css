@@ -198,3 +198,49 @@ body,
 body * {
   font-family: Poppins, "Poppins Fallback", sans-serif !important;
 }
+
+.hero-accent-script {
+  font-family: "Kaushan Script", cursive !important;
+  font-weight: 400;
+  font-size: 1.12em;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  display: inline-block;
+  padding-inline: 0.06em 0.18em;
+  margin-inline: 0 -0.1em;
+  background-image: linear-gradient(90deg, #BD8732 0%, #e0b462 55%, #f0ca78 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #1A493A) drop-shadow(0 5px 12px rgba(26, 73, 58, 0.72));
+}
+
+@keyframes maya-ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.maya-ticker-track {
+  animation: maya-ticker-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.maya-ticker-viewport:hover .maya-ticker-track,
+.maya-ticker-viewport:focus-within .maya-ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maya-ticker-viewport {
+    overflow-x: auto;
+  }
+
+  .maya-ticker-track {
+    animation: none;
+  }
+}

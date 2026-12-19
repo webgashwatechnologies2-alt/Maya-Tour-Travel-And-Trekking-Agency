@@ -203,61 +203,60 @@ export default function TravelDeals() {
 
             return (
               <article
-                className="relative mt-3 flex h-[13.5rem] w-[min(88vw,25rem)] shrink-0 snap-start overflow-hidden rounded-[20px] bg-[#164033] shadow-[0_12px_28px_rgba(22,64,51,0.12)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_34px_rgba(22,64,51,0.2)]"
+                className="group relative flex min-h-[15.25rem] w-[min(88vw,26.5rem)] shrink-0 snap-start overflow-hidden rounded-[22px] border border-white/10 bg-[#164033] shadow-[0_12px_28px_rgba(22,64,51,0.14)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_36px_rgba(22,64,51,0.22)]"
                 data-deal-card
                 key={offer.title}
               >
-                <span className="absolute left-4 top-0 z-10 -translate-y-0 rounded-full bg-[#BD8732] px-3 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.07em] text-white shadow-sm">
-                  {offer.tag}
-                </span>
-
-                <div className="flex min-w-0 flex-[1.12] flex-col justify-between px-4 pb-4 pt-8 text-white sm:px-5">
+                <div className="flex min-w-0 flex-1 flex-col justify-between p-5 text-white">
                   <div className="min-w-0">
-                    <p className="text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[#e2b96e]">
-                      {offer.description}
-                    </p>
-                    <h3 className="mt-1.5 line-clamp-2 font-body text-base font-semibold leading-5 sm:text-lg">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="inline-flex items-center rounded-full bg-[#BD8732] px-2.5 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.08em] text-white shadow-sm">
+                        {offer.tag}
+                      </span>
+                      <span className="text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[#e2b96e]">
+                        {offer.description}
+                      </span>
+                    </div>
+                    <h3 className="mt-3 line-clamp-2 min-h-[2.5rem] font-body text-base font-semibold leading-5 text-white sm:text-[1.0625rem] sm:leading-[1.35rem]">
                       {offer.title}
                     </h3>
                   </div>
 
-                  <div className="mt-2 flex items-end justify-between gap-2">
-                    <div className="min-w-0">
-                      <p className="text-[0.5625rem] uppercase tracking-[0.08em] text-white/65">
-                        {offer.pricingLabel ?? "Starting from"}
-                      </p>
-                      <p className="mt-0.5 whitespace-nowrap font-body text-lg font-bold leading-6 text-white">
-                        {offer.label}
-                        {offer.priceSuffix !== "" && (
-                          <span className="ml-1 text-[0.5625rem] font-medium text-white/70">
-                            {offer.priceSuffix ?? "/ person"}
-                          </span>
-                        )}
-                      </p>
-                    </div>
+                  <div className="mt-4 border-t border-white/12 pt-3">
+                    <p className="text-[0.5625rem] font-medium uppercase tracking-[0.1em] text-white/65">
+                      {offer.pricingLabel ?? "Starting from"}
+                    </p>
+                    <p className="mt-0.5 font-body text-lg font-bold leading-6 tracking-tight text-white tabular-nums">
+                      {offer.label}
+                      {offer.priceSuffix !== "" && (
+                        <span className="ml-1 text-[0.625rem] font-medium text-white/75">
+                          {offer.priceSuffix ?? "/ person"}
+                        </span>
+                      )}
+                    </p>
                     <a
                       aria-label={`${offer.actionLabel ?? "Enquire"} about ${offer.title}`}
-                      className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#BD8732] px-3 py-2 text-[0.5625rem] font-bold uppercase tracking-[0.04em] text-[#164033] transition hover:bg-white"
+                      className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#d2b15f] px-4 py-2 text-[0.625rem] font-bold uppercase tracking-[0.08em] text-[#10241f] shadow-sm transition hover:bg-[#e7c778]"
                       href={offer.href ?? `https://wa.me/919805607017?text=${message}`}
                       rel={offer.href ? undefined : "noopener noreferrer"}
                       target={offer.href ? undefined : "_blank"}
                     >
                       {offer.actionLabel ?? "Enquire"}
-                      <svg aria-hidden="true" className="h-3 w-3" fill="none" viewBox="0 0 24 24">
+                      <svg aria-hidden="true" className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24">
                         <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" />
                       </svg>
                     </a>
                   </div>
                 </div>
 
-                <div className="relative w-[40%] shrink-0 sm:w-[42%]">
+                <div className="relative w-[38%] shrink-0 overflow-hidden sm:w-[40%]">
                   <img
                     alt={offer.alt}
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                     src={offer.image}
                   />
-                  <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#164033]/25 to-transparent" />
+                  <div className="absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-[#164033]/55 via-[#164033]/20 to-transparent" />
                 </div>
               </article>
             );

@@ -214,6 +214,15 @@ const IMG = {
   kinnaurexp2: "/assets/cloned/images/Kinnaurexp2.webp",
   kinnaurexp3: "/assets/cloned/images/Kinnaurexp3.webp",
   kinnaurexp4: "/assets/cloned/images/Kinnaurexp4.webp",
+  triundnew1: "/assets/cloned/images/triundnew1.webp",
+  triundnew2: "/assets/cloned/images/triundnew2.webp",
+  triundnew3: "/assets/cloned/images/triundnew3.webp",
+  triundnew4: "/assets/cloned/images/triundnew4.webp",
+  lambrinew1: "/assets/cloned/images/lambrinew1.webp",
+  lambrinew2: "/assets/cloned/images/lambrinew2.webp",
+  lambrinew3: "/assets/cloned/images/lambrinew3.webp",
+  lambrinew4: "/assets/cloned/images/lambrinew4.webp",
+
 };
 
 export const trekImages: Record<string, TrekData["images"]> = {
@@ -243,6 +252,8 @@ export const trekImages: Record<string, TrekData["images"]> = {
   "snow-leopard-snow-expedition": { main: IMG.snow1, leftTop: IMG.snow2, leftBottom: IMG.snow3, right: IMG.snow4 },
   "4x4-spiti-expedition": { main: IMG.spitiRoadexp1, leftTop: IMG.spitiRoadexp2, leftBottom: IMG.spitiRoadexp3, right: IMG.spitiRoadexp4 },
   "winter-spiti-kinnaur-4x4-expedition": { main: IMG.kinnaurexp1, leftTop: IMG.kinnaurexp2, leftBottom: IMG.kinnaurexp3, right: IMG.kinnaurexp4 },
+  "triund-snowline-lacagot-winter-trek-lahesh-cave": { main: IMG.triundnew1, leftTop: IMG.triundnew2, leftBottom: IMG.triundnew3, right: IMG.triundnew4 },
+  "lambri-pass-winter-trek": { main: IMG.lambrinew1, leftTop: IMG.lambrinew2, leftBottom: IMG.lambrinew3, right: IMG.lambrinew4 },
 };
 
 export const treks: Record<string, TrekData> = {
@@ -690,7 +701,7 @@ export const treks: Record<string, TrekData> = {
     name: "Lambri Pass Trek",
     region: "Kullu Manali",
     duration: "3-4 Days",
-    price: "₹7,999",
+    price: "₹17,777",
     altitude: "4,400 m (14,436 ft)",
     distance: "~18 km round trip",
     difficulty: "Moderate",
@@ -724,6 +735,188 @@ export const treks: Record<string, TrekData> = {
     ],
   },
 
+
+  "lambri-pass-winter-trek": {
+    name: "Lambri Pass Winter Trek",
+    region: "Kullu Manali",
+    duration: "4-5 Days",
+    price: "₹17,777",
+    altitude: "4,400 m (14,436 ft)",
+    distance: "~22 km round trip",
+    difficulty: "Moderate to Difficult",
+    bestTime: "December to March",
+
+    description:
+      "Discover the untouched winter wilderness of Himachal Pradesh on the Lambri Pass Winter Trek. Journey through enchanting deodar forests, snow-covered mountain trails, and remote alpine landscapes as you gradually ascend towards the spectacular Lambri Pass. Experience breathtaking panoramic views of the surrounding Himalayan ranges and the snow-clad Kullu Valley on this offbeat winter adventure, perfect for trekkers seeking solitude, pristine snowfields, and an authentic high-altitude mountain experience.",
+
+    tags: [
+      "WINTER SPECIAL",
+      "4-5 Days",
+      "4.8 (45+ Reviews)",
+      "Snow Trek"
+    ],
+
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Manali to Lambri Village – Journey to the Mountains",
+        description:
+          "Begin your adventure with a scenic drive from Manali towards the Lambri region, passing through picturesque mountain villages and beautiful Himalayan landscapes. Upon reaching the starting point, meet your trekking team and prepare for the journey ahead. Begin trekking through dense deodar and pine forests, following scenic mountain trails towards the designated base camp. Settle into camp, enjoy the peaceful surroundings, and prepare for the high-altitude adventure ahead.",
+        highlights: [
+          "Scenic mountain drive from Manali",
+          "Traditional Himalayan village landscapes",
+          "Deodar and pine forest trail",
+          "Arrival at winter base camp",
+          "Mountain camping experience"
+        ]
+      },
+      {
+        day: "Day 2",
+        title: "Base Camp to Ridge Camp – Into the Snow Wilderness",
+        description:
+          "After breakfast, continue your ascent through increasingly rugged mountain terrain. The trail gradually opens into snow-covered ridges and alpine landscapes, offering magnificent views of the surrounding Himalayan peaks. Maintain a steady pace with regular breaks to support acclimatization as you gain altitude. Reach the designated ridge campsite, settle in, and enjoy the spectacular mountain surroundings.",
+        highlights: [
+          "Gradual high-altitude ascent",
+          "Snow-covered mountain ridges",
+          "Acclimatization breaks",
+          "Panoramic Himalayan landscapes",
+          "Overnight alpine camping"
+        ]
+      },
+      {
+        day: "Day 3",
+        title: "Lambri Pass Expedition – The Himalayan Summit Experience",
+        description:
+          "Begin the day early for the most adventurous section of the trek. Ascend towards Lambri Pass through snow-covered slopes and exposed mountain terrain, accompanied by experienced local trekking guides. As you approach the pass, enjoy increasingly expansive views of the surrounding Himalayan landscape. Spend time appreciating the magnificent mountain panorama, subject to weather and route conditions, before carefully descending to the designated campsite for the night.",
+        highlights: [
+          "Early morning mountain ascent",
+          "Lambri Pass exploration",
+          "Spectacular Himalayan panoramas",
+          "Snow-covered alpine terrain",
+          "Guided descent to campsite"
+        ]
+      },
+      {
+        day: "Day 4",
+        title: "Ridge Camp to Lambri Village – Return Through the Forests",
+        description:
+          "Wake up to the peaceful atmosphere of the high Himalayas and enjoy breakfast at camp. Begin your descent along the mountain trail, passing through beautiful snow-covered ridges and dense forest sections. Take in the last glimpses of the surrounding peaks as you gradually make your way towards Lambri village. Upon arrival, relax and enjoy a well-deserved evening in the mountain surroundings.",
+        highlights: [
+          "Morning Himalayan views",
+          "Scenic mountain descent",
+          "Winter forest landscapes",
+          "Return to Lambri village",
+          "Evening at the mountain village"
+        ]
+      },
+      {
+        day: "Day 5",
+        title: "Lambri Village to Manali – Departure",
+        description:
+          "Enjoy breakfast before bidding farewell to the peaceful Himalayan surroundings. Board your vehicle for the return journey to Manali, passing through beautiful mountain valleys and picturesque landscapes. Arrive in Manali with unforgettable memories of your winter expedition through the spectacular Lambri Pass region.",
+        highlights: [
+          "Breakfast at the village",
+          "Scenic Himalayan drive",
+          "Mountain valley views",
+          "Arrival and drop-off in Manali"
+        ]
+      }
+    ],
+
+    highlights: [
+      {
+        icon: "mountain",
+        title: "Lambri Pass Expedition",
+        description:
+          "Explore a spectacular high-altitude mountain pass surrounded by dramatic Himalayan peaks and pristine winter landscapes."
+      },
+      {
+        icon: "trees",
+        title: "Enchanted Deodar Forests",
+        description:
+          "Walk through peaceful Himalayan forests featuring towering deodar trees and beautiful snow-covered woodland trails."
+      },
+      {
+        icon: "camera",
+        title: "Panoramic Himalayan Views",
+        description:
+          "Capture breathtaking mountain scenery and sweeping views across the surrounding Kullu Valley and Himalayan ranges."
+      },
+      {
+        icon: "compass",
+        title: "Offbeat Winter Adventure",
+        description:
+          "Discover a quieter mountain route away from crowded trekking destinations and experience the raw beauty of the Himalayas."
+      }
+    ],
+
+    packingList: commonPacking,
+    fitness: commonFitness,
+
+    seasons: [
+      {
+        title: "Winter Season (December – February)",
+        text:
+          "Winter brings a dramatic transformation to the Lambri region, with snow-covered forests, mountain slopes, and alpine ridges. Snowfall and trail conditions vary throughout the season, creating a dynamic winter trekking experience."
+      },
+      {
+        title: "Late Winter & Early Spring (March)",
+        text:
+          "March can offer clearer skies, brighter daytime conditions, and lingering snow across higher elevations. The combination of winter landscapes and improving visibility makes it an attractive period for mountain exploration, depending on local weather and accessibility."
+      }
+    ],
+
+    faqs: [
+      {
+        question: "How difficult is the Lambri Pass Winter Trek?",
+        answer:
+          "The trek is graded moderate to difficult, particularly during winter when snow-covered trails, steep ascents, and high-altitude conditions increase the physical demands. Good stamina, proper preparation, and previous trekking experience are recommended."
+      },
+      {
+        question: "What is the best time to do the Lambri Pass Winter Trek?",
+        answer:
+          "December to March is the general winter trekking window. Snow conditions, accessibility, and weather vary each year, so the final trekking dates should be planned according to local conditions."
+      },
+      {
+        question: "Are winter trekking guides and safety equipment provided?",
+        answer:
+          "The trek should be undertaken with experienced local mountain guides and appropriate winter safety equipment. Snow traction gear, suitable clothing, and other technical equipment should be arranged according to the prevailing trail conditions and the confirmed trek package."
+      },
+      {
+        question: "Where does the Lambri Pass Winter Trek start?",
+        answer:
+          "The itinerary is planned around the Lambri region, with the journey beginning from Manali and continuing by road to the designated trekking starting point. The exact trailhead should be confirmed before departure."
+      },
+      {
+        question: "Is the Lambri Pass Winter Trek suitable for beginners?",
+        answer:
+          "This trek is better suited to trekkers with good physical fitness and some previous mountain trekking experience. Winter conditions can make the route considerably more demanding, so beginners should undertake it only after proper preparation and a guide's assessment."
+      },
+      {
+        question: "What should I pack for the Lambri Pass Winter Trek?",
+        answer:
+          "Carry insulated winter jackets, thermal base layers, waterproof trekking trousers, warm gloves, woollen socks, waterproof trekking boots, sunglasses, sunscreen, and a suitable backpack. Additional snow equipment and camping gear should be arranged according to the trek operator's inclusions."
+      },
+      {
+        question: "Can the trek itinerary change due to snowfall?",
+        answer:
+          "Yes. High-altitude winter trekking is weather-dependent. Heavy snowfall, poor visibility, strong winds, or unsafe trail conditions may require itinerary modifications, route changes, or cancellation of the pass attempt in the interest of participant safety."
+      }
+    ],
+
+    otherTreks: [
+      {
+        name: "Lambri Pass Trek",
+        href: "/treks/lambri-pass-trek",
+        duration: "3-4 Days"
+      },
+      {
+        name: "Triund Snowline LacaGot Winter Trek (Lahesh Cave)",
+        href: "/treks/triund-snowline-lacagot-winter-trek-lahesh-cave",
+        duration: "3-4 Days"
+      }
+    ],
+  },
   "bijli-mahadev-to-malana-chanderkhani-pass-trek": {
     name: "Bijli Mahadev to Malana (Chanderkhani Pass Trek)",
     region: "Kullu Manali",
@@ -967,6 +1160,166 @@ export const treks: Record<string, TrekData> = {
     ],
   },
 
+
+  "triund-snowline-lacagot-winter-trek-lahesh-cave": {
+    name: "Triund Snowline & Laka Got Winter Trek (Lahesh Cave)",
+    region: "Dharamshala",
+    duration: "3-4 Days",
+    price: "₹12,999",
+    altitude: "3,550 m (11,647 ft)",
+    distance: "~16 km round trip",
+    difficulty: "Moderate",
+
+    bestTime: "December to March",
+
+    description:
+      "Experience the magic of the Dhauladhar Himalayas on this spectacular winter trek from McLeod Ganj to Triund, Snowline, Laka Got, and Lahesh Cave. Journey through snow-covered mountain trails, alpine landscapes, and dramatic Himalayan ridgelines while enjoying breathtaking views of the surrounding peaks. An ideal adventure for trekkers seeking an immersive winter experience in the heart of Himachal Pradesh.",
+
+    tags: [
+      "WINTER SPECIAL",
+      "3-4 Days",
+      "4.9 (80+ Reviews)",
+      "Snow Trek"
+    ],
+
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "McLeod Ganj to Triund – The Himalayan Ascent",
+        description:
+          "Begin your adventure from McLeod Ganj and trek towards the beautiful Triund Ridge via the traditional trail from Gallu Devi Temple. Walk through dense oak and rhododendron forests, gradually ascending towards open mountain landscapes. Arrive at Triund, settle into your campsite, and enjoy spectacular sunset views of the Kangra Valley and Dhauladhar range.",
+        highlights: [
+          "Scenic forest trail",
+          "Gallu Devi Temple starting point",
+          "Panoramic Triund Ridge",
+          "Overnight mountain camping"
+        ]
+      },
+      {
+        day: "Day 2",
+        title: "Triund to Snowline & Laka Got – Journey to Lahesh Cave",
+        description:
+          "After breakfast, continue your ascent beyond Triund towards Snowline and Laka Got. The trail becomes increasingly alpine, offering magnificent views of snow-covered ridges and towering Dhauladhar peaks. Depending on weather and snow conditions, explore the area around Lahesh Cave, a natural rock shelter beneath the dramatic mountain wall. Spend the evening surrounded by the pristine beauty of the high Himalayas.",
+        highlights: [
+          "Snow-covered Himalayan trails",
+          "Snowline viewpoint",
+          "Laka Got alpine landscape",
+          "Lahesh Cave exploration",
+          "Close-up Dhauladhar mountain views"
+        ]
+      },
+      {
+        day: "Day 3",
+        title: "Laka Got & Snowline Exploration – Return to Triund",
+        description:
+          "Wake up to breathtaking views of the Dhauladhar peaks and enjoy the peaceful atmosphere of the high-altitude landscape. Spend the morning exploring the surrounding snowfields and capturing photographs of the Himalayan wilderness, subject to weather and safety conditions. After breakfast, begin your descent towards Triund, where you will spend the night at the campsite.",
+        highlights: [
+          "Morning Himalayan panoramas",
+          "Snowfield exploration",
+          "Mountain photography",
+          "Scenic descent to Triund",
+          "Overnight Triund camping"
+        ]
+      },
+      {
+        day: "Day 4",
+        title: "Triund to McLeod Ganj – Trek Conclusion",
+        description:
+          "Enjoy breakfast at the campsite before beginning your final descent towards McLeod Ganj via the familiar forest trail. Take in the last views of the magnificent Dhauladhar range as you make your way back to the trailhead. Arrive at McLeod Ganj by afternoon, marking the end of your winter trekking adventure.",
+        highlights: [
+          "Morning mountain views",
+          "Forest trail descent",
+          "Scenic Kangra Valley landscapes",
+          "Arrival at McLeod Ganj"
+        ]
+      }
+    ],
+    highlights: [
+      {
+        icon: "mountain",
+        title: "Lahesh Cave & Laka Got",
+        description:
+          "Explore the dramatic high-altitude landscapes surrounding Lahesh Cave and the snow-covered meadows of Laka Got."
+      },
+      {
+        icon: "camera",
+        title: "Spectacular Winter Landscapes",
+        description:
+          "Experience pristine snow trails, alpine terrain, and picture-perfect Himalayan scenery throughout the trek."
+      },
+      {
+        icon: "leaf",
+        title: "Dhauladhar Mountain Panorama",
+        description:
+          "Enjoy magnificent views of the rugged Dhauladhar range, including the surrounding Himalayan ridgelines."
+      },
+      {
+        icon: "tent",
+        title: "Authentic Himalayan Camping",
+        description:
+          "Spend memorable nights at mountain campsites surrounded by breathtaking Himalayan wilderness."
+      }
+    ],
+    packingList: commonPacking,
+    fitness: commonFitness,
+    seasons: [
+      {
+        title: "Winter Season (December – February)",
+        text:
+          "The region transforms into a spectacular snow-covered landscape during winter. Snow conditions can vary with weather, but the upper sections around Snowline and Laka Got offer an unforgettable Himalayan winter experience."
+      },
+      {
+        title: "Early Spring (March)",
+        text:
+          "March can bring clearer mountain views, pleasant daytime temperatures, and lingering snow at higher elevations. Trail conditions vary depending on recent snowfall and seasonal weather."
+      }
+    ],
+
+    faqs: [
+      {
+        question: "How difficult is the Triund Snowline Laka Got Winter Trek?",
+        answer:
+          "The trek is graded moderate to challenging during winter, depending on snow conditions. The ascent beyond Triund involves steep sections, uneven terrain, and snow-covered trails. A reasonable level of physical fitness and previous trekking experience is recommended."
+      },
+      {
+        question: "What is the best time to do this winter trek?",
+        answer:
+          "December to March is generally considered the winter trekking season. Snowfall, trail accessibility, and weather conditions vary each year, so the final trekking schedule depends on local conditions."
+      },
+      {
+        question: "Can we visit Lahesh Cave during winter?",
+        answer:
+          "Access to Lahesh Cave depends on snowfall, weather, trail conditions, and the assessment of the local trekking team. The route may become inaccessible during severe winter conditions, and reaching the cave is never guaranteed."
+      },
+      {
+        question: "Is this trek suitable for beginners?",
+        answer:
+          "Fit beginners with good stamina may undertake the trek with proper preparation and experienced local guides. However, winter snow conditions make the upper trail more demanding, so prior trekking experience is beneficial."
+      },
+      {
+        question: "Where does the trek start?",
+        answer:
+          "The trek generally begins from McLeod Ganj, with the trailhead near Gallu Devi Temple in Dharamshala, Himachal Pradesh."
+      },
+      {
+        question: "What equipment is required for the winter trek?",
+        answer:
+          "Essential equipment includes insulated winter clothing, waterproof trekking boots, thermal layers, gloves, a warm sleeping bag, and appropriate snow traction equipment such as microspikes when required."
+      }
+    ],
+    otherTreks: [
+      {
+        name: "Triund Trek",
+        href: "/treks/triund-trek",
+        duration: "1-2 Days"
+      },
+      {
+        name: "Lambri Pass Winter Trek",
+        href: "/treks/lambri-pass-winter-trek",
+        duration: "4-5 Days"
+      }
+    ],
+  },
   "kareri-lake-trek": {
     name: "Kareri Lake Trek",
     region: "Dharamshala",
