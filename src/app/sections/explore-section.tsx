@@ -19,7 +19,7 @@ export default function ExploreSection({ logos = Logo_data, listRow2Data = listR
       <div className="grid gap-10.5 grid-cols-6 max-lg:gap-12 max-md:grid-cols-1 md:max-lg:grid-cols-2 2xl:gap-[2.8125rem]">
         <div className="block min-w-0 col-start-[span_2] col-end-[span_2] max-lg:[grid-column-start:initial] max-lg:[grid-column-end:initial]">
           <a href="/" aria-label="Maya Tours home" className="inline-flex w-fit">
-            <img className="w-[8.0625rem] block max-w-full overflow-clip object-contain aspect-[auto_240/90] align-middle h-[3.0625rem] max-lg:w-37 max-lg:h-14 2xl:w-34.5 2xl:h-[52.5px]" data-component="image" alt="Maya Tour Travel and Trekking Agency" height="90" src="/assets/cloned/images/maya-logo-updated.jpeg" width="270" />
+            <img style={{borderRadius :'100%'}} className="h-[3.0625rem] w-[3.0625rem] block max-w-full overflow-clip object-cover align-middle max-lg:h-14 max-lg:w-14 2xl:h-[52.5px] 2xl:w-[52.5px]" data-component="image" alt="Maya Tour Travel and Trekking Agency" height="90" src="/assets/cloned/images/maya-logo-updated.jpeg" width="270" />
           </a>
           <p className="block mt-[17.5px] text-muted-foreground text-xs leading-5 max-w-[17.5rem] max-lg:mt-5 max-lg:leading-[1.4375rem] max-lg:[font-size:inherit] max-lg:max-w-xs 2xl:mt-[1.175rem] 2xl:text-[0.8125rem] 2xl:leading-[1.3125rem] 2xl:max-w-[18.75rem]">
             Private Himachal journeys rooted in local expertise. Crafting bespoke mountain treks, remote valley expeditions, spiritual circuits, and immersive slow travel experiences.

@@ -958,7 +958,8 @@ export default function SiteHeader({
             aria-label="Maya Tour Travel and Trekking Agency Home"
           >
             <img
-              className={`h-11 w-auto shrink-0 object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-12 lg:h-[58px] ${
+            style={{borderRadius:'100%'}}
+              className={`h-11 w-11 shrink-0 rounded-full object-cover transition-transform duration-300 group-hover:scale-[1.03] sm:h-12 sm:w-12 lg:h-[58px] lg:w-[58px] ${
                 isScrolled || isForceWhite
                   ? "drop-shadow-[0_1px_3px_rgba(26,73,58,0.18)]"
                   : "drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]"

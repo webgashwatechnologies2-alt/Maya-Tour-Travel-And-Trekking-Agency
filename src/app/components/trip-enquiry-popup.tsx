@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import TripEnquiryModal from "./trip-enquiry-modal";
 
-const popupSeenKey = "maya-trip-enquiry-shown";
+const popupSeenKey = "maya-trip-enquiry-shown-v2";
 
 export default function TripEnquiryPopup() {
   const [isOpen, setIsOpen] = useState(false);
@@ -12,12 +12,20 @@ export default function TripEnquiryPopup() {
   console.log("[TripEnquiryPopup] Component mounted");
 
   useEffect(() => {
+    // Clear legacy flags set by older versions of this popup
+    try {
+      window.sessionStorage.removeItem("maya-trip-enquiry-shown");
+      window.localStorage.removeItem("maya-trip-enquiry-shown");
+    } catch (e) {
+      // ignore storage cleanup errors
+    }
+
     const openPopup = () => {
       console.log("[TripEnquiryPopup] Opening popup");
       try {
-        window.sessionStorage.setItem(popupSeenKey, "true");
+        window.localStorage.setItem(popupSeenKey, "true");
       } catch (e) {
-        console.error("[TripEnquiryPopup] sessionStorage error:", e);
+        console.error("[TripEnquiryPopup] localStorage error:", e);
       }
       setIsOpen(true);
     };
@@ -26,17 +34,17 @@ export default function TripEnquiryPopup() {
     window.addEventListener("maya:open-trip-enquiry", openPopup);
     console.log("[TripEnquiryPopup] Event listener added");
 
-    // Auto-show popup after 2 seconds on any page (if not shown before)
+    // Auto-show popup after 2 seconds only on the visitor's first visit
     const timer = window.setTimeout(() => {
       try {
-        const seen = window.sessionStorage.getItem(popupSeenKey);
+        const seen = window.localStorage.getItem(popupSeenKey);
         console.log("[TripEnquiryPopup] Timer fired, seen:", seen);
         if (seen !== "true") {
           openPopup();
         }
       } catch (e) {
-        console.error("[TripEnquiryPopup] sessionStorage check error:", e);
-        // If sessionStorage fails, show popup anyway
+        console.error("[TripEnquiryPopup] localStorage check error:", e);
+        // If storage is unavailable, show popup anyway
         openPopup();
       }
     }, 2000);
