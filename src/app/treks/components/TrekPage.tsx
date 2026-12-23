@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useState, useRef } from "react";
 import Link from "next/link";
@@ -7,7 +7,7 @@ import ExploreSection from "../../sections/explore-section";
 import { submitLead } from "../../../lib/lead-submission";
 
 const THEME = {
-  "--accent": "#c9a84c",
+  "--accent": "#C9A84C",
   "--accent-hover": "#d8bb6a",
   "--accent-soft": "#fbf5e4",
   "--accent-line": "#ead9a6",
@@ -169,6 +169,8 @@ interface TrekData {
   }>;
   bookingNote?: string;
   galleryTitle?: string;
+  insurancePrice?: number;
+  insuranceDistance?: string;
   otherTreks: Array<{
     name: string;
     href: string;
@@ -191,23 +193,21 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
   const isTour = trekData.kind === "tour" && !isChurdhar;
   const itemLabel = isTour ? "trip" : "trek";
 
-  const distanceText = String(trekData.distance ?? "");
+  const distanceText = String(trekData.insuranceDistance ?? trekData.distance ?? "");
   const distanceMatch = distanceText.match(/\d+(?:\.\d+)?/);
+  const trekDistanceKm = distanceMatch ? Number(distanceMatch[0]) : isChurdhar ? 18 : null;
 
-  const trekDistanceKm = distanceMatch
-    ? Number(distanceMatch[0])
-    : isChurdhar
-      ? 18
-      : null;
+  const computedInsurancePrice =
+    trekDistanceKm !== null ? (trekDistanceKm <= 25 ? 300 : 500) : null;
 
   const insurancePrice =
-    !isTour && trekDistanceKm !== null
-      ? trekDistanceKm <= 25
-        ? 300
-        : 500
-      : null;
+    trekData.insurancePrice ?? computedInsurancePrice;
 
+  // Show insurance when we have a known price (explicit or distance-based).
+  // For pages with no distance info, only show when price is explicitly configured.
   const showInsurance = insurancePrice !== null;
+  const insuranceDistanceLabel =
+    trekData.insuranceDistance ?? (trekDistanceKm !== null ? trekData.distance : "Confirmed during booking");
 
   const [openDays, setOpenDays] = useState<number[]>([0]);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -469,7 +469,7 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
               <div className="flex items-center gap-2">
                 <Icon
                   name="pin"
-                  className="h-5 w-5 text-[#c9a84c]"
+                  className="h-5 w-5 text-[#C9A84C]"
                 />
 
                 <div>
@@ -491,13 +491,13 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
               <div className="flex items-center gap-3">
                 <div className="text-xs sm:text-sm">
                   {trekData.price === "Price on request" ? (
-                    <span className="font-bold text-[#c9a84c]">
+                    <span className="font-bold text-[#C9A84C]">
                       {trekData.price}
                     </span>
                   ) : (
                     <>
                       From{" "}
-                      <span className="font-bold text-[#c9a84c]">
+                      <span className="font-bold text-[#C9A84C]">
                         {trekData.price}
                       </span>{" "}
                       / person
@@ -507,7 +507,7 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
 
                 <a
                   href="#enquiry"
-                  className="rounded-full bg-[#c9a84c] px-5 py-2 text-xs font-bold text-[#10241f] shadow-md transition-all hover:scale-105 hover:bg-[#d8bb6a]"
+                  className="rounded-full bg-[#C9A84C] px-5 py-2 text-xs font-bold text-[#10241f] shadow-md transition-all hover:scale-105 hover:bg-[#d8bb6a]"
                 >
                   Book Now
                 </a>
@@ -725,7 +725,7 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
               >
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div className="flex items-start gap-3">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#153f32] text-[#c9a84c]">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#153f32] text-[#C9A84C]">
                       <Icon name="shield" className="h-7 w-7" />
                     </span>
 
@@ -758,13 +758,13 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
 
                 <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-[#ead9a6] pt-4 text-xs">
                   <span className="rounded-full bg-white px-3 py-2 font-semibold text-[#153f32]">
-                    Trek Distance: {trekData.distance}
+                    Trek Distance: {insuranceDistanceLabel}
                   </span>
 
                   <span className="rounded-full bg-white px-3 py-2 font-semibold text-[#8a6a28]">
-                    {trekDistanceKm !== null && trekDistanceKm <= 25
-                      ? "Up to 25 KM · ₹300/person"
-                      : "Above 25 KM · ₹500/person"}
+                    {insurancePrice <= 300
+                      ? "Up to 25 km - ₹300/person"
+                      : "Above 25 km - ₹500/person"}
                   </span>
                 </div>
 
@@ -1502,3 +1502,4 @@ export default function TrekPage({ trekData }: { trekData: TrekData }) {
     </>
   );
 }
+

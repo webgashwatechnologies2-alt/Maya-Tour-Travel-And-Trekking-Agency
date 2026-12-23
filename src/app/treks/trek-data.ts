@@ -46,6 +46,8 @@ export interface TrekData {
   }>;
   bookingNote?: string;
   galleryTitle?: string;
+  insurancePrice?: number;
+  insuranceDistance?: string;
   otherTreks: Array<{
     name: string;
     href: string;
@@ -550,6 +552,8 @@ export const treks: Record<string, TrekData> = {
   },
 
   "bhrigu-lake-trek": {
+    insurancePrice: 300,
+    insuranceDistance: "As per route / confirmed during booking",
     name: "Bhrigu Lake Trek",
     region: "Kullu Manali",
     duration: "3 Days",
@@ -1603,6 +1607,8 @@ export const treks: Record<string, TrekData> = {
   },
 
   "snow-leopard-snow-expedition": {
+    insurancePrice: 500,
+    insuranceDistance: "As per itinerary (high-altitude expedition)",
     name: "Snow Leopard Snow Expedition",
     region: "Spiti",
     duration: "6-7 Days",
@@ -1657,6 +1663,8 @@ export const treks: Record<string, TrekData> = {
   },
 
   "4x4-spiti-expedition": {
+    insurancePrice: 500,
+    insuranceDistance: "As per itinerary (multi-day expedition)",
     name: "4×4 Spiti Expedition",
     region: "Kinnaur & Spiti",
     duration: "6 Nights / 7 Days",
@@ -1732,6 +1740,8 @@ export const treks: Record<string, TrekData> = {
 
   "winter-spiti-kinnaur-4x4-expedition": {
     kind: "tour",
+    insurancePrice: 500,
+    insuranceDistance: "As per itinerary (road expedition)",
     name: "Winter ❄️ Spiti-Kinnaur 4×4 Expedition",
     region: "Kinnaur & Spiti",
     duration: "7 Nights / 8 Days",

@@ -59,7 +59,7 @@ export default function FeaturedTrekCollection() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 left-1/2 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-[#bd8732]/[0.08] blur-3xl"
+        className="pointer-events-none absolute -top-24 left-1/2 h-80 w-[42rem] -translate-x-1/2 rounded-full bg-[#C9A84C]/[0.08] blur-3xl"
       />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
@@ -67,8 +67,8 @@ export default function FeaturedTrekCollection() {
         <div className="flex flex-col gap-6 border-b border-[#e3d9c8] pb-8 lg:flex-row lg:items-end lg:justify-between lg:pb-10">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2.5">
-              <span className="h-px w-7 bg-[#BD8732]" aria-hidden="true" />
-              <span className="text-[0.625rem] font-bold uppercase tracking-[0.18em] text-[#BD8732] sm:text-xs">
+              <span className="h-px w-7 bg-[#C9A84C]" aria-hidden="true" />
+              <span className="text-[0.625rem] font-bold uppercase tracking-[0.18em] text-[#C9A84C] sm:text-xs">
                 Guided Himalayan Trails
               </span>
             </div>
@@ -99,7 +99,7 @@ export default function FeaturedTrekCollection() {
 
             return (
               <article
-                className="group flex flex-col overflow-hidden rounded-[22px] border border-[#e2d9cb] bg-white shadow-[0_12px_32px_rgba(22,64,51,0.06)] transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-[#BD8732]/45 hover:shadow-[0_22px_48px_rgba(22,64,51,0.12)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                className="group flex flex-col overflow-hidden rounded-[22px] border border-[#e2d9cb] bg-white shadow-[0_12px_32px_rgba(22,64,51,0.06)] transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-[#C9A84C]/45 hover:shadow-[0_22px_48px_rgba(22,64,51,0.12)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
                 key={trek.title}
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#164033]/10">
@@ -121,7 +121,7 @@ export default function FeaturedTrekCollection() {
                   <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2">
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[#164033] shadow-sm">
                       <span
-                        className="h-1.5 w-1.5 rounded-full bg-[#BD8732]"
+                        className="h-1.5 w-1.5 rounded-full bg-[#C9A84C]"
                         aria-hidden="true"
                       />
                       {trek.region}
@@ -130,7 +130,7 @@ export default function FeaturedTrekCollection() {
                 </div>
 
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[#BD8732]">
+                  <p className="text-[0.625rem] font-bold uppercase tracking-[0.14em] text-[#C9A84C]">
                     {trek.subtitle}
                   </p>
                   <h3 className="mt-1.5 font-body text-xl font-semibold leading-snug text-[#164033]">
@@ -145,7 +145,7 @@ export default function FeaturedTrekCollection() {
                       {trek.highlights}
                     </span>
                     <a
-                      className="group/btn inline-flex shrink-0 items-center gap-2 rounded-full bg-[#164033] px-4 py-2.5 text-[0.625rem] font-bold uppercase tracking-[0.1em] text-white transition-colors hover:bg-[#BD8732] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164033]"
+                      className="group/btn inline-flex shrink-0 items-center gap-2 rounded-full bg-[#164033] px-4 py-2.5 text-[0.625rem] font-bold uppercase tracking-[0.1em] text-white transition-colors hover:bg-[#C9A84C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#164033]"
                       href={`https://wa.me/919805607017?text=${message}`}
                       rel="noopener noreferrer"
                       target="_blank"
@@ -164,7 +164,7 @@ export default function FeaturedTrekCollection() {
         <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#e2d9cb] bg-white/80 px-5 py-4 backdrop-blur-xs sm:flex-row sm:items-center sm:px-6">
           <div className="flex items-center gap-2.5">
             <span
-              className="h-2 w-2 shrink-0 rounded-full bg-[#BD8732]"
+              className="h-2 w-2 shrink-0 rounded-full bg-[#C9A84C]"
               aria-hidden="true"
             />
             <p className="text-xs font-semibold tracking-wide text-[#4f463b] sm:text-[0.8125rem]">
@@ -172,7 +172,7 @@ export default function FeaturedTrekCollection() {
             </p>
           </div>
           <a
-            className="group/all inline-flex shrink-0 items-center gap-2 rounded-full bg-[#BD8732] px-5 py-2.5 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#164033] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BD8732]"
+            className="group/all inline-flex shrink-0 items-center gap-2 rounded-full bg-[#C9A84C] px-5 py-2.5 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-white transition-colors hover:bg-[#164033] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A84C]"
             href="/treks"
           >
             Explore All Treks

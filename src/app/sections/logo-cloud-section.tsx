@@ -47,7 +47,7 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
 
                   <div className="mt-6 grid flex-1 grid-cols-1 gap-5">
                     <a
-                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c9a84c]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
+                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C9A84C]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
                       data-component="link"
                       href="/treks/churdhar-trek"
                     >
@@ -77,7 +77,7 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
                         </div>
                         <div className="mt-4 flex items-center justify-between border-t border-[#eef0e9] pt-3.5">
                           <span className="text-[11px] font-semibold text-[#68766e]">Summit Trail</span>
-                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#BD8732]">
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#C9A84C]">
                             <Icon11 /> View Details
                           </span>
                         </div>
@@ -85,7 +85,7 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
                     </a>
 
                     <a
-                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#c9a84c]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
+                      className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#dfe3d9] bg-white shadow-[0_8px_24px_rgba(22,64,51,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C9A84C]/60 hover:shadow-[0_16px_36px_rgba(22,64,51,0.1)] sm:grid-cols-[1.05fr_1.65fr]"
                       data-component="link"
                       href="/treks/triund-trek"
                     >
@@ -115,7 +115,7 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
                         </div>
                         <div className="mt-4 flex items-center justify-between border-t border-[#eef0e9] pt-3.5">
                           <span className="text-[11px] font-semibold text-[#68766e]">Beginner Friendly</span>
-                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#BD8732]">
+                          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#164033] px-4 py-2 text-[10px] font-bold uppercase tracking-[0.1em] text-white transition-colors group-hover:bg-[#C9A84C]">
                             <Icon11 /> View Details
                           </span>
                         </div>
@@ -184,12 +184,12 @@ export default function LogoCloudSection({ mediaCard2Data = MediaCard2_data } = 
                     </div>
 
                     <div className="mt-6 space-y-5">
-                      <blockquote className="rounded-r-xl border-l-2 border-[#BD8732] bg-[#f7f7f3] px-4 py-3.5 text-xs italic leading-5 text-[#526058] sm:text-[13px] sm:leading-6">
+                      <blockquote className="rounded-r-xl border-l-2 border-[#C9A84C] bg-[#f7f7f3] px-4 py-3.5 text-xs italic leading-5 text-[#526058] sm:text-[13px] sm:leading-6">
                         &ldquo;Choose a route by region, season and experience level. Our local trek team will help plan the right Himalayan itinerary.&rdquo;
                       </blockquote>
 
                       <a
-                        className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#164033] px-6 text-xs font-bold uppercase tracking-[0.1em] text-white shadow-sm transition hover:bg-[#BD8732]"
+                        className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#164033] px-6 text-xs font-bold uppercase tracking-[0.1em] text-white shadow-sm transition hover:bg-[#C9A84C]"
                         data-component="button"
                         href="https://wa.me/919805607017?text=Hi%2C%20please%20help%20me%20choose%20a%20Himachal%20trek."
                       >

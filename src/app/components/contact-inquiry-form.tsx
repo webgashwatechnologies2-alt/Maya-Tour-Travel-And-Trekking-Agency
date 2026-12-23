@@ -5,7 +5,7 @@ import { useState } from "react";
 import { submitLead } from "../../lib/lead-submission";
 
 const fieldClassName =
-  "mt-2 min-h-12 w-full rounded-xl border border-[#dfe4dc] bg-[#fbfcf9] px-4 py-3 text-sm text-[#173329] outline-none transition placeholder:text-[#9aa39c] focus:border-[#a98a43] focus:ring-2 focus:ring-[#c9a84c]/20";
+  "mt-2 min-h-12 w-full rounded-xl border border-[#dfe4dc] bg-[#fbfcf9] px-4 py-3 text-sm text-[#173329] outline-none transition placeholder:text-[#9aa39c] focus:border-[#a98a43] focus:ring-2 focus:ring-[#C9A84C]/20";
 
 export default function ContactInquiryForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
@@ -119,7 +119,7 @@ export default function ContactInquiryForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#173f32] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#245744] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
+        className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#173f32] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#245744] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
       >
         {status === "sending" ? "Sending enquiry…" : "Send enquiry"}
       </button>

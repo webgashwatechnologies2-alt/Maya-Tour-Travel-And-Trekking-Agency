@@ -8,7 +8,7 @@ import { submitLead } from "../../../lib/lead-submission";
 
 
 const THEME = {
-  "--accent": "#c9a84c",
+  "--accent": "#C9A84C",
   "--accent-hover": "#d8bb6a",
   "--accent-soft": "#fbf5e4",
   "--accent-line": "#ead9a6",
@@ -301,6 +301,7 @@ const otherTreks = [
 
 const tabs = [
   { id: "overview", label: "Overview" },
+  { id: "insurance", label: "Insurance" },
   { id: "plan", label: "Day-wise plan" },
   { id: "highlights", label: "Highlights" },
   { id: "pack", label: "What to pack" },
@@ -442,7 +443,7 @@ export default function ChurdharTrekPage() {
           <div className="mx-auto max-w-[1300px] px-4 py-4 sm:px-6 lg:px-0">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <div className="flex items-center gap-2">
-                <svg className="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="h-5 w-5 text-[#C9A84C]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
                 </svg>
                 <div>
@@ -458,11 +459,11 @@ export default function ChurdharTrekPage() {
               </div>
               <div className="flex items-center gap-3">
                 <div className="text-xs sm:text-sm">
-                  From <span className="font-bold text-[#c9a84c]">₹7,999</span> / person
+                  From <span className="font-bold text-[#C9A84C]">₹100</span> / person per day
                 </div>
                 <a
                   href="#enquiry"
-                  className="rounded-full bg-[#c9a84c] px-5 py-2 text-xs font-bold text-[#10241f] hover:bg-[#d8bb6a] transition-all hover:scale-105 shadow-md"
+                  className="rounded-full bg-[#C9A84C] px-5 py-2 text-xs font-bold text-[#10241f] hover:bg-[#d8bb6a] transition-all hover:scale-105 shadow-md"
                 >
                   Book Now
                 </a>
@@ -659,6 +660,59 @@ export default function ChurdharTrekPage() {
                 ))}
               </div>
             </div>
+            <section
+              id="insurance"
+              className="mt-8 overflow-hidden rounded-2xl border border-[#ead9a6] bg-gradient-to-r from-[#fbf5e4] to-white p-5 sm:p-6"
+            >
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-start gap-3">
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#153f32] text-[#C9A84C]">
+                    <Icon name="shield" className="h-7 w-7" />
+                  </span>
+
+                  <div>
+                    <h2 className="text-lg font-bold text-[#153f32]">
+                      Trek Insurance
+                    </h2>
+
+                    <p className="mt-1 text-sm leading-6 text-[#66736b]">
+                      Travel with added peace of mind. Insurance charges
+                      are calculated according to the trek distance.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-[#ead9a6] bg-white px-5 py-3 sm:min-w-[155px] sm:text-center">
+                  <p className="text-xs font-medium text-[#78837d]">
+                    Insurance Charges
+                  </p>
+
+                  <p className="mt-1 text-2xl font-bold text-[#153f32]">
+                    ₹300
+                  </p>
+
+                  <p className="text-xs text-[#78837d]">
+                    Per Person
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-[#ead9a6] pt-4 text-xs">
+                <span className="rounded-full bg-white px-3 py-2 font-semibold text-[#153f32]">
+                  Trek Distance: ~18 km round trip
+                </span>
+
+                <span className="rounded-full bg-white px-3 py-2 font-semibold text-[#8a6a28]">
+                  Up to 25 km - ₹300/person
+                </span>
+              </div>
+
+              <p className="mt-3 text-[11px] leading-5 text-[#78837d]">
+                Insurance coverage and benefits are subject to the
+                applicable insurance policy and terms.
+              </p>
+            </section>
+
             <section id="overview" className="scroll-mt-40 pt-8">
               <h2 className="text-2xl font-semibold tracking-tight text-[#0f2a20]">
                 Trip overview
@@ -818,6 +872,7 @@ export default function ChurdharTrekPage() {
                 ))}
               </div>
             </section>
+
             <section className="pt-12">
               <h2 className="text-2xl font-semibold tracking-tight text-[#0f2a20]">
                 Difficulty &amp; best time

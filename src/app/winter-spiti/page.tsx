@@ -191,5 +191,6 @@ const winterSpitiData = {
 };
 
 export default function WinterSpitiPage() {
-  return <TrekPage trekData={winterSpitiData} />;
+  return <TrekPage trekData={{ ...winterSpitiData, insurancePrice: 500, insuranceDistance: "As per itinerary (road expedition)" }} />;
 }
+

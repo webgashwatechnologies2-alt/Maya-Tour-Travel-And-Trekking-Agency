@@ -12,7 +12,6 @@ import FeatureGridSection from "./sections/feature-grid-section";
 import FeatureGridSection2 from "./sections/feature-grid-section2";
 import FeatureGridSection3 from "./sections/feature-grid-section3";
 import FeatureGridSection4 from "./sections/feature-grid-section4";
-import WfaCertificationSection from "./sections/wfa-certification-section";
 import ExploreSection from "./sections/explore-section";
 import Icon9 from "./svgs/svg-icon9";
 import HimachalAtlas from "./components/himachal-atlas";
@@ -264,7 +263,7 @@ export default function Page() {
                                 ]
                               }),
                               _jsxs("a", {
-                                className: "inline-flex min-w-0 shrink-0 self-end items-center gap-2 rounded-xl bg-[#BD8732] px-5 py-3 text-white text-[0.6875rem] font-bold leading-4 tracking-[1.05px] uppercase cursor-pointer transition-colors hover:bg-[#BD8732] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BD8732] xl:self-auto",
+                                className: "inline-flex min-w-0 shrink-0 self-end items-center gap-2 rounded-xl bg-[#C9A84C] px-5 py-3 text-white text-[0.6875rem] font-bold leading-4 tracking-[1.05px] uppercase cursor-pointer transition-colors hover:bg-[#C9A84C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A84C] xl:self-auto",
                                 "data-component": "link",
                                 href: "/treks",
                                 children: [
@@ -293,7 +292,7 @@ export default function Page() {
                   _jsx(FeatureGridSection3, {}),
                   _jsx(FeaturedTrekCollection, {}),
                   _jsx(FeatureGridSection4, {}),
-                  _jsx(WfaCertificationSection, {}),
+
                   _jsx("section", {
                     className: "block pt-[1.3125rem] pb-10.5 px-7 max-md:pt-4 max-lg:pb-12 max-md:px-4 md:max-lg:pt-6 md:max-lg:px-6 2xl:pt-[22.5px] 2xl:pb-[2.8125rem] 2xl:px-7.5",
                     children: _jsx("div", {
@@ -327,7 +326,8 @@ export default function Page() {
                           }),
                           _jsxs("a", {
                             style: {
-                              backgroundColor: "#C9A84C"
+                              backgroundColor: "#C9A84C",
+                              color: "#FFFFFF"
                             },
                             className: "h-11.5 min-h-[2.1875rem] flex min-w-0 py-3.5 px-7 rounded-full justify-center items-center gap-[0.4375rem] text-color-001 text-xs font-bold leading-[1.125rem] tracking-[1.23px] uppercase bg-color-006 shadow-[var(--clr-1)_0px_0px_0px_0pxvar(--clr-1)_0px_0px_0px_0px,var(--color-006)_0px_20px_25px_-5px,var(--color-006)_0px_8px_10px_-6px] cursor-pointer max-lg:h-13 max-lg:min-h-10 max-lg:py-4 max-lg:px-8 max-lg:gap-2 max-lg:leading-5 max-lg:tracking-[1.4px] max-lg:[font-size:inherit] 2xl:h-[3.05rem] 2xl:min-h-[37.5px] 2xl:py-[0.9375rem] 2xl:px-7.5 2xl:gap-[7.5px] 2xl:text-[0.8125rem] 2xl:leading-[1.1875rem] 2xl:tracking-[1.31px] hover:bg-primary",
                             "data-component": "button",

@@ -292,7 +292,7 @@ export default function HimachalAtlas() {
               className="flex w-full min-w-0 flex-1 flex-col text-left animate-in fade-in slide-in-from-right-4 duration-300"
             >
               <header className="border-b border-[#e8ece9] px-5 py-4 sm:px-6">
-                <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#BD8732]">
+                <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#C9A84C]">
                   Himachal Pradesh <span aria-hidden="true">→</span> {activeDistrict.name}
                 </p>
                 <h3
@@ -355,7 +355,7 @@ export default function HimachalAtlas() {
                  
                   <Link
                     href="/contact"
-                    className="inline-flex items-center justify-center rounded-full bg-[#BD8732] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#BD8732] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BD8732]"
+                    className="inline-flex items-center justify-center rounded-full bg-[#C9A84C] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C9A84C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A84C]"
                   >
                     Plan trip
                   </Link>
@@ -365,7 +365,7 @@ export default function HimachalAtlas() {
           ) : (
             <div className="flex w-full flex-1 min-w-0 flex-col text-left animate-in fade-in duration-500">
               <header className="border-b border-[#e8ece9] px-5 py-4 sm:px-6">
-                <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#BD8732]">Himachal Pradesh · Interactive atlas</p>
+                <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#C9A84C]">Himachal Pradesh · Interactive atlas</p>
                 <h3 className="mt-1.5 font-body text-xl font-bold leading-tight text-[#17231f] sm:text-2xl" data-component="heading">
                   Choose a district
                 </h3>
@@ -398,7 +398,7 @@ export default function HimachalAtlas() {
               </div>
               <div className="flex items-center justify-between bg-[#0c3031] px-5 py-3.5 sm:px-6">
                 <p className="text-sm font-semibold text-white">Explore Himachal</p>
-                <Link href="/treks" className="rounded-full bg-[#BD8732] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#BD8732]">
+                <Link href="/treks" className="rounded-full bg-[#C9A84C] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C9A84C]">
                   View treks
                 </Link>
               </div>

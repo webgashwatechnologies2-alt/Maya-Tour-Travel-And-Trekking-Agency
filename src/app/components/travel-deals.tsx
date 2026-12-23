@@ -129,8 +129,8 @@ export default function TravelDeals() {
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-5">
           <div className="min-w-0">
-            <p className="inline-flex items-center gap-2 rounded-full bg-[#BD8732]/15 px-3 py-1 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-[#164033]">
-              <span aria-hidden="true" className="text-[#BD8732]">
+            <p className="inline-flex items-center gap-2 rounded-full bg-[#C9A84C]/15 px-3 py-1 text-[0.625rem] font-bold uppercase tracking-[0.12em] text-[#164033]">
+              <span aria-hidden="true" className="text-[#C9A84C]">
                 ✦
               </span>
               Himachal travel offers
@@ -140,7 +140,7 @@ export default function TravelDeals() {
               id="travel-deals-title"
             >
               Offers to inspire your next{" "}
-              <span className="text-[#BD8732]">mountain escape.</span>
+              <span className="text-[#C9A84C]">mountain escape.</span>
             </h2>
             <p className="mt-2 max-w-2xl text-sm leading-6 text-[#58675f]">
               Discover handpicked journeys across Himachal, with current
@@ -152,13 +152,13 @@ export default function TravelDeals() {
             <span className="mr-1 inline-flex items-center gap-2 text-xs text-[#58675f]">
               <span
                 aria-hidden="true"
-                className="h-2 w-2 rounded-full bg-[#BD8732]"
+                className="h-2 w-2 rounded-full bg-[#C9A84C]"
               />
               Auto-scrolling
             </span>
             <button
               aria-label="Scroll offers left"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#164033]/25 bg-white text-[#164033] transition hover:border-[#BD8732] hover:bg-[#164033] hover:text-white"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#164033]/25 bg-white text-[#164033] transition hover:border-[#C9A84C] hover:bg-[#164033] hover:text-white"
               onClick={() => scrollOffers(-1)}
               type="button"
             >
@@ -168,7 +168,7 @@ export default function TravelDeals() {
             </button>
             <button
               aria-label="Scroll offers right"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#164033]/25 bg-white text-[#164033] transition hover:border-[#BD8732] hover:bg-[#164033] hover:text-white"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#164033]/25 bg-white text-[#164033] transition hover:border-[#C9A84C] hover:bg-[#164033] hover:text-white"
               onClick={() => scrollOffers(1)}
               type="button"
             >
@@ -210,7 +210,7 @@ export default function TravelDeals() {
                 <div className="flex min-w-0 flex-1 flex-col justify-between p-5 text-white">
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="inline-flex items-center rounded-full bg-[#BD8732] px-2.5 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.08em] text-white shadow-sm">
+                      <span className="inline-flex items-center rounded-full bg-[#C9A84C] px-2.5 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.08em] text-white shadow-sm">
                         {offer.tag}
                       </span>
                       <span className="text-[0.625rem] font-semibold uppercase tracking-[0.12em] text-[#e2b96e]">

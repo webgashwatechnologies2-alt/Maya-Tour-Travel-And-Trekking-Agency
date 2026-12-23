@@ -10,7 +10,7 @@ type TripEnquiryModalProps = {
 };
 
 const fieldClassName =
-  "mt-1.5 min-h-11 w-full rounded-xl border border-[#dfe4dc] bg-[#f8faf8] px-3.5 py-2.5 text-sm text-[#173329] outline-none transition placeholder:text-[#9aa39c] focus:border-[#a98a43] focus:ring-2 focus:ring-[#c9a84c]/20";
+  "mt-1.5 min-h-11 w-full rounded-xl border border-[#dfe4dc] bg-[#f8faf8] px-3.5 py-2.5 text-sm text-[#173329] outline-none transition placeholder:text-[#9aa39c] focus:border-[#a98a43] focus:ring-2 focus:ring-[#C9A84C]/20";
 
 const planningBenefits = [
   "Local Himachal knowledge",
@@ -197,7 +197,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
             type="button"
             onClick={onClose}
             aria-label="Close trip enquiry form"
-            className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-[#e1e6e0] bg-white text-lg text-[#53645b] shadow-sm transition hover:bg-[#f4f4ee] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]"
+            className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-[#e1e6e0] bg-white text-lg text-[#53645b] shadow-sm transition hover:bg-[#f4f4ee] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C]"
           >
             ×
           </button>
@@ -228,7 +228,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
             />
             <div className="grid gap-x-4 gap-y-4 sm:grid-cols-2">
               <label htmlFor="trip-name" className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#526258] sm:col-span-2">
-                Full name <span className="text-[#bd8732]">*</span>
+                Full name <span className="text-[#C9A84C]">*</span>
                 <input
                   className={fieldClassName}
                   id="trip-name"
@@ -241,7 +241,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
               </label>
 
               <label htmlFor="trip-phone" className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#526258]">
-                WhatsApp / phone <span className="text-[#bd8732]">*</span>
+                WhatsApp / phone <span className="text-[#C9A84C]">*</span>
                 <input
                   className={fieldClassName}
                   id="trip-phone"
@@ -269,7 +269,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
               </label>
 
               <label htmlFor="trip-destination" className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#526258]">
-                Destination / query <span className="text-[#bd8732]">*</span>
+                Destination / query <span className="text-[#C9A84C]">*</span>
                 <input
                   className={fieldClassName}
                   id="trip-destination"
@@ -291,7 +291,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
               </label>
 
               <label htmlFor="trip-travellers" className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#526258]">
-                Total travellers <span className="text-[#bd8732]">*</span>
+                Total travellers <span className="text-[#C9A84C]">*</span>
                 <select
                   className={fieldClassName}
                   id="trip-travellers"
@@ -309,7 +309,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
               </label>
 
               <label htmlFor="trip-type" className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#526258]">
-                What are you planning? <span className="text-[#bd8732]">*</span>
+                What are you planning? <span className="text-[#C9A84C]">*</span>
                 <select
                   className={fieldClassName}
                   id="trip-type"
@@ -331,7 +331,7 @@ export default function TripEnquiryModal({ isOpen, onClose }: TripEnquiryModalPr
             <button
               type="submit"
               disabled={status === "sending"}
-              className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#173f32] px-5 py-3 text-sm font-bold text-white shadow-[0_8px_20px_rgba(21,63,50,0.18)] transition hover:bg-[#245744] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
+              className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#173f32] px-5 py-3 text-sm font-bold text-white shadow-[0_8px_20px_rgba(21,63,50,0.18)] transition hover:bg-[#245744] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {status === "sending" ? "Sending request…" : "Request a trip plan"}
             </button>

@@ -301,7 +301,7 @@ function Pill({
 }
 
 const primaryBtn =
-  "inline-flex items-center gap-2 rounded-full bg-[#c9a84c] px-7 py-3.5 text-sm font-semibold text-[#0b2e22] shadow-sm transition hover:bg-[#d8bb6a] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c] focus-visible:ring-offset-2";
+  "inline-flex items-center gap-2 rounded-full bg-[#C9A84C] px-7 py-3.5 text-sm font-semibold text-[#0b2e22] shadow-sm transition hover:bg-[#d8bb6a] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] focus-visible:ring-offset-2";
 
 export default function AboutPage() {
   return (
@@ -522,7 +522,7 @@ export default function AboutPage() {
             </div>
 
             <div className="mt-8 flex flex-col items-start gap-6 rounded-2xl bg-[#0b2e22] p-8 text-white sm:flex-row sm:items-center sm:p-10">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#c9a84c]/30 bg-[#c9a84c]/10 text-[#d8bb71]">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#C9A84C]/30 bg-[#C9A84C]/10 text-[#d8bb71]">
                 <Icon name="compass" className="h-7 w-7" />
               </div>
               <div className="flex-1">
@@ -540,7 +540,7 @@ export default function AboutPage() {
               </div>
               <a
                 href="/contact"
-                className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[#c9a84c]/70 px-6 py-3 text-sm font-semibold text-[#e2c779] transition hover:bg-[#c9a84c] hover:text-[#0b2e22]"
+                className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[#C9A84C]/70 px-6 py-3 text-sm font-semibold text-[#e2c779] transition hover:bg-[#C9A84C] hover:text-[#0b2e22]"
               >
                 Talk to us
                 <Icon name="arrow" className="h-4 w-4" />
@@ -813,7 +813,7 @@ export default function AboutPage() {
                 href="https://wa.me/919805607017?text=Hi%20Maya%20Tours%2C%20I%20would%20like%20to%20plan%20a%20Himalayan%20trip."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center rounded-full border border-[#d5ddd5] px-7 py-3.5 text-sm font-semibold text-[#173d31] transition hover:border-[#c9a84c] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c] focus-visible:ring-offset-2"
+                className="inline-flex items-center rounded-full border border-[#d5ddd5] px-7 py-3.5 text-sm font-semibold text-[#173d31] transition hover:border-[#C9A84C] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] focus-visible:ring-offset-2"
               >
                 WhatsApp our team
               </a>

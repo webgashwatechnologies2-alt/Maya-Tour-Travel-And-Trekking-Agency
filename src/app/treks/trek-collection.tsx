@@ -92,7 +92,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search a trek, region, or difficulty..."
-                className="h-12 w-full rounded-md border border-white bg-white pl-11 pr-4 text-sm text-[#173329] outline-none transition placeholder:text-[#929b95] focus:border-[#a88639] focus:ring-2 focus:ring-[#c9a84c]/20"
+                className="h-12 w-full rounded-md border border-white bg-white pl-11 pr-4 text-sm text-[#173329] outline-none transition placeholder:text-[#929b95] focus:border-[#a88639] focus:ring-2 focus:ring-[#C9A84C]/20"
               />
             </label>
             <label className="sr-only" htmlFor="region-filter">Filter by region</label>
@@ -100,7 +100,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
               id="region-filter"
               value={activeRegion}
               onChange={(event) => setActiveRegion(event.target.value)}
-              className="h-12 w-full min-w-0 rounded-md border border-white bg-white px-4 text-sm text-[#42564c] outline-none focus:border-[#a88639] focus:ring-2 focus:ring-[#c9a84c]/20"
+              className="h-12 w-full min-w-0 rounded-md border border-white bg-white px-4 text-sm text-[#42564c] outline-none focus:border-[#a88639] focus:ring-2 focus:ring-[#C9A84C]/20"
             >
               {regions.map((region) => (
                 <option key={region} value={region}>{region}</option>
@@ -111,7 +111,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
               id="difficulty-filter"
               value={activeDifficulty}
               onChange={(event) => setActiveDifficulty(event.target.value)}
-              className="h-12 w-full min-w-0 rounded-md border border-white bg-white px-4 text-sm text-[#42564c] outline-none focus:border-[#a88639] focus:ring-2 focus:ring-[#c9a84c]/20"
+              className="h-12 w-full min-w-0 rounded-md border border-white bg-white px-4 text-sm text-[#42564c] outline-none focus:border-[#a88639] focus:ring-2 focus:ring-[#C9A84C]/20"
             >
               {difficulties.map((difficulty) => (
                 <option key={difficulty} value={difficulty}>{difficulty}</option>
@@ -151,7 +151,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
                         <span className="text-[#92999c]">{trek.difficulty}</span>
                       </p>
                       <h3 className="mt-2 text-lg font-medium leading-snug text-[#1b2428] sm:text-xl">
-                        <a href={`/treks/${trek.slug}`} className="transition hover:text-[#BD8732]">
+                        <a href={`/treks/${trek.slug}`} className="transition hover:text-[#C9A84C]">
                           {trek.name}
                         </a>
                       </h3>
@@ -202,15 +202,15 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
                         {trek.bestTime}
                       </p>
                       <div className="mt-3 border-t border-[#e6e8e9] pt-3">
-                        <p className="text-xl font-semibold text-[#BD8732]">{trek.price}</p>
-                        <p className="mt-1 text-xs text-[#BD8732]">
+                        <p className="text-xl font-semibold text-[#C9A84C]">{trek.price}</p>
+                        <p className="mt-1 text-xs text-[#C9A84C]">
                           {trek.price === "Price on request" ? "Ask for current availability" : `Starting from ${trek.region}`}
                         </p>
                       </div>
                       <div className="mt-4 flex flex-wrap items-center gap-3 sm:justify-end lg:flex-col lg:items-stretch">
                         <a
                           href={`/treks/${trek.slug}`}
-                          className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-[#BD8732] px-5 py-2.5 text-center text-xs font-semibold text-white transition hover:bg-[#BD8732]"
+                          className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-[#C9A84C] px-5 py-2.5 text-center text-xs font-semibold text-white transition hover:bg-[#C9A84C]"
                         >
                           See trip details <span aria-hidden="true">➜</span>
                         </a>
@@ -218,7 +218,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
                           href={`https://wa.me/919805607017?text=${message}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-xs font-semibold text-[#59666b] underline decoration-[#c6ced0] underline-offset-4 transition hover:text-[#BD8732]"
+                          className="text-xs font-semibold text-[#59666b] underline decoration-[#c6ced0] underline-offset-4 transition hover:text-[#C9A84C]"
                         >
                           Enquire on WhatsApp
                         </a>
@@ -239,7 +239,7 @@ export default function TrekCollection({ treks }: { treks: TrekCard[] }) {
                   setActiveRegion("All regions");
                   setActiveDifficulty("All levels");
                 }}
-                className="mt-5 rounded-full bg-[#173f32] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#bd8732]"
+                className="mt-5 rounded-full bg-[#173f32] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#C9A84C]"
               >
                 Clear filters
               </button>

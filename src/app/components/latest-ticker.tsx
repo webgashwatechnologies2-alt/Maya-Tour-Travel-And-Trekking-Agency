@@ -48,7 +48,7 @@ function TickerList({ hidden = false }: { hidden?: boolean }) {
             tabIndex={hidden ? -1 : undefined}
             className={
               item.highlight
-                ? "whitespace-nowrap text-xs font-semibold text-[#164033] underline decoration-[#BD8732] decoration-[1.5px] underline-offset-4 transition-colors hover:text-[#BD8732] sm:text-[13px]"
+                ? "whitespace-nowrap text-xs font-semibold text-[#164033] underline decoration-[#C9A84C] decoration-[1.5px] underline-offset-4 transition-colors hover:text-[#C9A84C] sm:text-[13px]"
                 : "whitespace-nowrap text-xs font-medium text-[#17231f] transition-colors hover:text-[#164033] hover:underline hover:underline-offset-4 sm:text-[13px]"
             }
           >
@@ -123,7 +123,7 @@ export default function LatestTicker() {
             />
             <Link
               href="/treks"
-              className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-semibold text-[#164033] transition-colors hover:text-[#BD8732] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c9a84c] sm:text-[13px]"
+              className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-semibold text-[#164033] transition-colors hover:text-[#C9A84C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A84C] sm:text-[13px]"
             >
               All treks
               <span aria-hidden="true">→</span>

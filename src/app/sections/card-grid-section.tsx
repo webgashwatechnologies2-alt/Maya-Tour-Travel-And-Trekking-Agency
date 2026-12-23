@@ -61,7 +61,7 @@ export default function CardGridSection({
       <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-5">
           <div>
-            <p className="text-[0.625rem] font-bold uppercase tracking-[0.16em] text-[#BD8732]">
+            <p className="text-[0.625rem] font-bold uppercase tracking-[0.16em] text-[#C9A84C]">
               Discover your next getaway
             </p>
             <h2
@@ -92,7 +92,7 @@ export default function CardGridSection({
                   className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2.5 text-xs font-medium transition sm:text-sm ${
                     isActive
                       ? "border-[#164033] bg-[#164033] text-white shadow-sm"
-                      : "border-[#d7ddd9] bg-white text-[#34443c] hover:border-[#BD8732] hover:text-[#164033]"
+                      : "border-[#d7ddd9] bg-white text-[#34443c] hover:border-[#C9A84C] hover:text-[#164033]"
                   }`}
                   key={filter.id}
                   onClick={() => setActiveFilter(filter.id)}
@@ -120,7 +120,7 @@ export default function CardGridSection({
           <div className="flex shrink-0 items-center gap-2">
             <button
               aria-label="Scroll tours left"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#BD8732] text-white transition hover:bg-[#164033] sm:h-10 sm:w-10"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#C9A84C] text-white transition hover:bg-[#164033] sm:h-10 sm:w-10"
               onClick={() => scrollTours(-1)}
               type="button"
             >
@@ -130,7 +130,7 @@ export default function CardGridSection({
             </button>
             <button
               aria-label="Scroll tours right"
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#BD8732] text-white transition hover:bg-[#164033] sm:h-10 sm:w-10"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-[#C9A84C] text-white transition hover:bg-[#164033] sm:h-10 sm:w-10"
               onClick={() => scrollTours(1)}
               type="button"
             >
@@ -159,7 +159,7 @@ export default function CardGridSection({
                   loading="lazy"
                   src={tour.imgSrc}
                 />
-                <span className="absolute right-3 top-3 rounded-full bg-[#BD8732] px-3 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.08em] text-white shadow-sm">
+                <span className="absolute right-3 top-3 rounded-full bg-[#C9A84C] px-3 py-1 text-[0.5625rem] font-bold uppercase tracking-[0.08em] text-white shadow-sm">
                   {tour.categoryLabel}
                 </span>
               </div>
@@ -168,7 +168,7 @@ export default function CardGridSection({
                 <p className="flex items-center gap-1.5 text-xs text-[#68746e]">
                   <svg
                     aria-hidden="true"
-                    className="h-3.5 w-3.5 text-[#BD8732]"
+                    className="h-3.5 w-3.5 text-[#C9A84C]"
                     fill="none"
                     viewBox="0 0 24 24"
                   >
@@ -180,7 +180,7 @@ export default function CardGridSection({
                     <circle cx="12" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.8" />
                   </svg>
                   {tour.location}
-                  <span aria-hidden="true" className="text-[#BD8732]">
+                  <span aria-hidden="true" className="text-[#C9A84C]">
                     ·
                   </span>
                   {tour.description}
@@ -202,7 +202,7 @@ export default function CardGridSection({
                     </p>
                   </div>
                   <a
-                    className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#BD8732] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#164033]"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#C9A84C] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#164033]"
                     href={`https://wa.me/919805607017?text=${encodeURIComponent(
                       `Hi Maya Tours, I would like to enquire about ${tour.title}.`,
                     )}`}

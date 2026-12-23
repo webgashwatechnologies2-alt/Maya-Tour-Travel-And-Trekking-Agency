@@ -93,7 +93,7 @@ export default function WhatsAppChooser() {
           type="button"
           onClick={() => setState(null)}
           aria-label="Close number selection"
-          className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full border border-[#dfe3d9] bg-white text-base text-[#53645b] transition hover:bg-[#eef0e9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c]"
+          className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full border border-[#dfe3d9] bg-white text-base text-[#53645b] transition hover:bg-[#eef0e9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C]"
         >
           ×
         </button>
@@ -125,7 +125,7 @@ export default function WhatsAppChooser() {
                 target={isWhatsApp ? "_blank" : undefined}
                 rel={isWhatsApp ? "noopener noreferrer" : undefined}
                 onClick={() => setState(null)}
-                className="flex items-center justify-between rounded-2xl border border-[#dfe3d9] bg-white px-4 py-3.5 transition hover:border-[#c9a84c] hover:bg-[#fbfaf5]"
+                className="flex items-center justify-between rounded-2xl border border-[#dfe3d9] bg-white px-4 py-3.5 transition hover:border-[#C9A84C] hover:bg-[#fbfaf5]"
               >
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#8a6a28]">

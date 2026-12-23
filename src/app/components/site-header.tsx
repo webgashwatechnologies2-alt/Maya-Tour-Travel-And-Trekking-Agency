@@ -300,23 +300,23 @@ const TREK_REGIONS: {
     ],
   },
 
-  {
-    region: "Winter Treks",
-    treks: [
-      {
-        name: "Triund Snowline LacaGot Winter Trek (Lahesh Cave)",
-        slug: "triund-snowline-lacagot-winter-trek-lahesh-cave",
-        badge: "season",
-        image: "/assets/cloned/images/triundnew1.webp",
-      },
-      {
-        name: "lambhri Pass Winter Trek",
-        slug: "lambhri-pass-winter-trek",
-        badge: "season",
-        image: "/assets/cloned/images/lambrinew1.webp",
-      },
-    ],
-  },
+  // {
+  //   region: "Winter Treks",
+  //   treks: [
+  //     {
+  //       name: "Triund Snowline LacaGot Winter Trek (Lahesh Cave)",
+  //       slug: "triund-snowline-lacagot-winter-trek-lahesh-cave",
+  //       badge: "season",
+  //       image: "/assets/cloned/images/triundnew1.webp",
+  //     },
+  //     {
+  //       name: "lambhri Pass Winter Trek",
+  //       slug: "lambhri-pass-winter-trek",
+  //       badge: "season",
+  //       image: "/assets/cloned/images/lambrinew1.webp",
+  //     },
+  //   ],
+  // },
 ];
 
 
@@ -409,7 +409,7 @@ const previewImage = hoveredTrek.image?.trim() || "";
 
         return (
           <div key={group.region}>
-            <p className="flex min-h-8 items-center border-l-[3px] border-[#c9a84c] pl-2.5 text-xs font-bold uppercase leading-4 tracking-wide text-[#0f2a20]">
+            <p className="flex min-h-8 items-center border-l-[3px] border-[#C9A84C] pl-2.5 text-xs font-bold uppercase leading-4 tracking-wide text-[#0f2a20]">
               {group.region}
             </p>
 
@@ -469,11 +469,11 @@ const previewImage = hoveredTrek.image?.trim() || "";
         href={href}
         aria-haspopup="true"
         aria-expanded={open}
-        className={`flex min-w-0 cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-2 text-[12px] font-semibold uppercase leading-5 tracking-[0.12em] transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a84c] ${
+        className={`flex min-w-0 cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-2 text-[12px] font-semibold uppercase leading-5 tracking-[0.12em] transition-colors duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C] ${
           open
             ? "text-[#e0c277]"
             : isScrolled || isForceWhite
-              ? "text-[#111111] hover:text-[#c9a84c]"
+              ? "text-[#111111] hover:text-[#C9A84C]"
               : "text-white hover:text-[#e0c277]"
         }`}
       >
@@ -497,7 +497,7 @@ const previewImage = hoveredTrek.image?.trim() || "";
       <div
         onMouseEnter={openDropdown}
         onMouseLeave={scheduleClose}
-        className={`fixed left-1/2 top-[6.4375rem] z-50 max-h-[calc(100dvh-8rem)] w-[min(1280px,96vw)] -translate-x-1/2 overflow-y-auto overscroll-contain pt-3 transition duration-200 2xl:top-[107.5px] ${
+        className={`fixed left-1/2 top-[6.4375rem] z-50 max-h-[calc(100dvh-8rem)] w-[min(1360px,98vw)] -translate-x-1/2 overflow-y-auto overscroll-contain pt-3 transition duration-200 2xl:top-[107.5px] ${
           open
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-1 opacity-0"
@@ -571,7 +571,7 @@ const previewImage = hoveredTrek.image?.trim() || "";
                 <a
                   href={href}
                   onClick={() => setOpen(false)}
-                  className="rounded-full bg-[#c9a84c] px-5 py-2.5 text-center text-xs font-bold text-[#10241f] transition hover:bg-[#d8bb6a]"
+                  className="rounded-full bg-[#C9A84C] px-5 py-2.5 text-center text-xs font-bold text-[#10241f] transition hover:bg-[#d8bb6a]"
                 >
                   View all treks
                 </a>
@@ -596,7 +596,7 @@ const previewImage = hoveredTrek.image?.trim() || "";
               <a
                 href={href}
                 onClick={() => setOpen(false)}
-                className="rounded-full bg-[#c9a84c] px-4 py-2 text-center text-xs font-bold text-[#10241f]"
+                className="rounded-full bg-[#C9A84C] px-4 py-2 text-center text-xs font-bold text-[#10241f]"
               >
                 View all treks
               </a>
@@ -604,7 +604,7 @@ const previewImage = hoveredTrek.image?.trim() || "";
               <a
                 href="/contact"
                 onClick={() => setOpen(false)}
-                className="rounded-full border border-[#c9a84c] px-4 py-2 text-center text-xs font-semibold text-[#173329]"
+                className="rounded-full border border-[#C9A84C] px-4 py-2 text-center text-xs font-semibold text-[#173329]"
               >
                 Plan a custom trek
               </a>
@@ -704,7 +704,7 @@ function BookingsDropdown({
           open
             ? "text-[#e0c277]"
             : isScrolled || isForceWhite
-              ? "text-[#111111] hover:text-[#c9a84c]"
+              ? "text-[#111111] hover:text-[#C9A84C]"
               : "text-white hover:text-[#e0c277]"
         }`}
       >
@@ -757,7 +757,7 @@ function BookingsDropdown({
                 onClick={() => setOpen(false)}
                 className="group flex items-center gap-4 rounded-xl border border-transparent p-3 transition-all hover:border-[#e9dfc3] hover:bg-[#faf8f1]"
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] group-hover:bg-[#c9a84c] group-hover:text-white">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] group-hover:bg-[#C9A84C] group-hover:text-white">
                   {item.icon}
                 </span>
 
@@ -964,16 +964,20 @@ export default function SiteHeader({
                   : "drop-shadow-[0_2px_8px_rgba(0,0,0,0.4)]"
               }`}
               alt="Maya Tour Travel and Trekking Agency Logo"
-              src="/assets/cloned/images/mayatourslogo.png"
-              width="120"
-              height="120"
+              src={
+                isScrolled || isForceWhite
+                  ? "/assets/cloned/images/maya-logo-updated.jpeg"
+                  : "/assets/cloned/images/maya-logo-updated.png"
+              }
+              width="150"
+              height="150"
             />
 
             <span
               aria-hidden="true"
               className={`hidden h-8 w-px shrink-0 sm:block ${
                 isScrolled || isForceWhite
-                  ? "bg-[#BD8732]/50"
+                  ? "bg-[#C9A84C]/50"
                   : "bg-[#e7c576]/60"
               }`}
             />
@@ -990,7 +994,7 @@ export default function SiteHeader({
                 <span
                   className={
                     isScrolled || isForceWhite
-                      ? "text-[#BD8732]"
+                      ? "text-[#C9A84C]"
                       : "text-[#f0ca78]"
                   }
                 >
@@ -1021,7 +1025,7 @@ export default function SiteHeader({
           <div
             className={`flex min-w-0 items-center gap-[3.5px] max-lg:hidden 2xl:gap-1 ${
               isScrolled || isForceWhite
-                ? "[&>a]:!text-[#111111] [&>a:hover]:!text-[#c9a84c] [&>div>a]:!text-[#111111] [&>div>a:hover]:!text-[#c9a84c]"
+                ? "[&>a]:!text-[#111111] [&>a:hover]:!text-[#C9A84C] [&>div>a]:!text-[#111111] [&>div>a:hover]:!text-[#C9A84C]"
                 : ""
             }`}
           >
@@ -1094,7 +1098,7 @@ export default function SiteHeader({
                 )
               }
               aria-haspopup="dialog"
-              className="flex min-w-0 items-center gap-[5.3px] rounded-full bg-[#c9a84c] px-[17.5px] py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#ddc16f]"
+              className="flex min-w-0 items-center gap-[5.3px] rounded-full bg-[#C9A84C] px-[17.5px] py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#ddc16f]"
             >
               Plan Trip
             </button>
@@ -1205,7 +1209,7 @@ export default function SiteHeader({
                 );
               }}
               aria-haspopup="dialog"
-              className="mt-2 rounded-full bg-[#c9a84c] px-5 py-3 text-center text-sm font-bold text-[#10241f]"
+              className="mt-2 rounded-full bg-[#C9A84C] px-5 py-3 text-center text-sm font-bold text-[#10241f]"
             >
               Plan Trip
             </button>

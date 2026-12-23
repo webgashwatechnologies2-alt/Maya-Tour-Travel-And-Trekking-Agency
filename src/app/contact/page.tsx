@@ -145,7 +145,7 @@ export default function ContactPage() {
             const cardClass = "group rounded-2xl border border-[#e9e9df] bg-white p-5 shadow-[0_12px_35px_rgba(16,45,34,0.07)] transition hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(16,45,34,0.12)] sm:p-6";
             const cardBody = (
               <>
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] transition group-hover:bg-[#c9a84c] group-hover:text-white">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f4f1e6] text-[#9d7d32] transition group-hover:bg-[#C9A84C] group-hover:text-white">
                   <svg
                     viewBox="0 0 24 24"
                     className="h-5 w-5"

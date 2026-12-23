@@ -13,7 +13,7 @@ export default function FeatureCard3({ d, styles }: { d: FeatureCard3Data; style
   return (
     <a
       className={cn(
-        "group flex w-full min-w-0 items-center gap-3 rounded-2xl border p-3 text-left transition duration-200 hover:-translate-y-0.5 hover:border-[#c9a84c]/60 hover:shadow-[0_8px_20px_rgba(26,45,36,0.08)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c9a84c] sm:gap-4 sm:p-3.5",
+        "group flex w-full min-w-0 items-center gap-3 rounded-2xl border p-3 text-left transition duration-200 hover:-translate-y-0.5 hover:border-[#C9A84C]/60 hover:shadow-[0_8px_20px_rgba(26,45,36,0.08)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A84C] sm:gap-4 sm:p-3.5",
         styles.className,
       )}
       data-component="link"

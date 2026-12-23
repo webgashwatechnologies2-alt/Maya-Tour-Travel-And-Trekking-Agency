@@ -340,8 +340,8 @@ export default function GalleryPage() {
                     onClick={() => setSelectedCategory(category)}
                     className={`shrink-0 rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                       isSelected
-                        ? "border-[#bd8732] bg-[#bd8732] text-white shadow-sm"
-                        : "border-[#e5e8e4] bg-[#f7f8f6] text-[#47574f] hover:border-[#bd8732] hover:text-[#173f32]"
+                        ? "border-[#C9A84C] bg-[#C9A84C] text-white shadow-sm"
+                        : "border-[#e5e8e4] bg-[#f7f8f6] text-[#47574f] hover:border-[#C9A84C] hover:text-[#173f32]"
                     }`}
                   >
                     {category}
@@ -353,7 +353,7 @@ export default function GalleryPage() {
 
           <div className="mb-7 mt-12 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-[#bd8732]">
+              <p className="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-[#C9A84C]">
                 The Maya Tours Gallery
               </p>
               <h2 className="mt-2 font-body text-2xl font-bold text-[#142b24] sm:text-3xl">
@@ -407,7 +407,7 @@ export default function GalleryPage() {
                         type="button"
                         onClick={() => setSelectedImage(image)}
                         aria-label={`View details for ${image.title}`}
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1c5682] transition hover:text-[#bd8732]"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1c5682] transition hover:text-[#C9A84C]"
                       >
                         View Details
                         <svg aria-hidden="true" className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -429,7 +429,7 @@ export default function GalleryPage() {
                   setSearchTerm("");
                   setSelectedCategory("All Moments");
                 }}
-                className="mt-5 rounded-full bg-[#173f32] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#bd8732]"
+                className="mt-5 rounded-full bg-[#173f32] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#C9A84C]"
               >
                 Clear filters
               </button>
@@ -440,7 +440,7 @@ export default function GalleryPage() {
         <section className="mt-20 bg-[#fffaf2] px-5 py-16 sm:px-8 lg:py-20">
           <div className="mx-auto max-w-6xl">
             <div className="mx-auto max-w-2xl text-center">
-              <span className="inline-flex rounded-full bg-[#bd8732]/10 px-4 py-2 text-[0.6rem] font-bold uppercase tracking-[0.17em] text-[#a66c1e]">
+              <span className="inline-flex rounded-full bg-[#C9A84C]/10 px-4 py-2 text-[0.6rem] font-bold uppercase tracking-[0.17em] text-[#a66c1e]">
                 Made for real journeys
               </span>
               <h2 className="mt-4 font-body text-2xl font-bold text-[#142b24] sm:text-3xl">
@@ -504,7 +504,7 @@ export default function GalleryPage() {
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#e7b45b]">Your next story starts here</p>
               <h2 className="mt-2 font-body text-2xl font-bold">Ready to make your own mountain memories?</h2>
             </div>
-            <a href="/contact" className="shrink-0 rounded-full bg-[#bd8732] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-white hover:text-[#173f32]">
+            <a href="/contact" className="shrink-0 rounded-full bg-[#C9A84C] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-white hover:text-[#173f32]">
               Plan Your Trip
             </a>
           </div>
@@ -530,13 +530,13 @@ export default function GalleryPage() {
               className="max-h-[70vh] min-h-64 w-full object-cover md:h-full md:max-h-[80vh]"
             />
             <div className="flex flex-col justify-center p-6 sm:p-8">
-              <span className="text-xs font-bold uppercase tracking-[0.17em] text-[#bd8732]">{selectedImage.category}</span>
+              <span className="text-xs font-bold uppercase tracking-[0.17em] text-[#C9A84C]">{selectedImage.category}</span>
               <h2 id="gallery-dialog-title" className="mt-3 font-body text-2xl font-bold text-[#173f32]">
                 {selectedImage.title}
               </h2>
               <p className="mt-2 text-sm font-semibold text-[#68746e]">{selectedImage.location}</p>
               <p className="mt-5 text-sm leading-6 text-[#68746e]">{selectedImage.description}</p>
-              <a href="/contact" className="mt-7 inline-flex w-fit rounded-full bg-[#173f32] px-5 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-[#bd8732]">
+              <a href="/contact" className="mt-7 inline-flex w-fit rounded-full bg-[#173f32] px-5 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-[#C9A84C]">
                 Plan a similar trip
               </a>
             </div>
@@ -544,7 +544,7 @@ export default function GalleryPage() {
               type="button"
               onClick={() => setSelectedImage(null)}
               aria-label="Close image details"
-              className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-xl text-[#173f32] shadow transition hover:bg-[#bd8732] hover:text-white"
+              className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-xl text-[#173f32] shadow transition hover:bg-[#C9A84C] hover:text-white"
             >
               <svg aria-hidden="true" className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path d="m6 6 12 12M18 6 6 18" strokeLinecap="round" strokeWidth="2" />

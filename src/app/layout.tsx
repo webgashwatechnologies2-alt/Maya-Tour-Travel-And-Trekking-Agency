@@ -29,7 +29,7 @@ export const metadata = {
     },
     "icons": {
         "icon": [
-            { "url": "/assets/cloned/images/mayatourslogo.png", "sizes": "180x180", "type": "image/jpeg" }
+            { "url": "/assets/cloned/images/maya-logo-updated.png", "sizes": "190x190", "type": "image/jpeg" }
         ]
     }
 };

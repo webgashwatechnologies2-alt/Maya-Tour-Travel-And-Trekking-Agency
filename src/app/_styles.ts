@@ -52,7 +52,7 @@ export type ListRow3Styles = {
 };
 
 export const MediaLink_styles: MediaLinkStyles[] = [
-    { className: "text-[#c9a84c] bg-clr-2", className2: "w-auto", className3: "text-[#c9a84c]", className4: "mx-auto" },
+    { className: "text-[#C9A84C] bg-clr-2", className2: "w-auto", className3: "text-[#C9A84C]", className4: "mx-auto" },
     { className: "text-[#5cb87a] bg-clr-4", className2: "w-auto", className3: "text-[#5cb87a]", className4: "mx-3.5 max-md:mx-3 md:max-lg:mx-4 2xl:mx-[0.9375rem]" },
     { className: "text-[#e8c46a] bg-clr-5", className2: "w-auto", className3: "text-[#e8c46a]", className4: "mx-3.5 max-md:mx-3 md:max-lg:mx-4 2xl:mx-[0.9375rem]" },
     { className: "text-clr-6 bg-clr-7", className2: "w-2.5", className3: "text-clr-6", className4: "mx-3.5 max-md:mx-3 md:max-lg:mx-4 2xl:mx-[0.9375rem]" },
