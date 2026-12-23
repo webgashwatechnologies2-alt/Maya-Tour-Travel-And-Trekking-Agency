@@ -1,4 +1,4 @@
-export interface TrekData {
+﻿export interface TrekData {
   kind?: "trek" | "tour";
   name: string;
   region: string;
