@@ -35,7 +35,7 @@ export const regionTrekData: RegionTrek[] = [
     treks: [
       { name: "Beas Kund trek" },
       { name: "Bhrigu lake trek" },
-      { name: "Lambri pass trek" },
+      { name: "lambhri pass trek" },
       { name: "Bijli Mahadev to Malana (Chanderkhani pass trek)" },
       { name: "Shreekhand Mahadev Kailash" },
     ],

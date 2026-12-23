@@ -438,7 +438,7 @@ export default function ChurdharTrekPage() {
         style={{ ...THEME, fontFamily: FONT_FAMILY }}
         className="min-h-screen bg-white pb-20 pt-[6.7rem] text-[#14221c] antialiased lg:pb-0"
       >
-        <div style={{marginTop: '1%'}} className="bg-gradient-to-r from-[#194739] to-[#194739] text-white shadow-lg">
+        <div  className="bg-gradient-to-r from-[#194739] to-[#194739] text-white shadow-lg">
           <div className="mx-auto max-w-[1300px] px-4 py-4 sm:px-6 lg:px-0">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <div className="flex items-center gap-2">

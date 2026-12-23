@@ -39,7 +39,7 @@ export default function Header() {
                 <li className="px-4 py-2 font-semibold border-b">Kullu‑Manali</li>
                 <li className="px-4 py-1"><Link href="/treks/beas-kund-trek" className="hover:underline">Beas Kund trek</Link></li>
                 <li className="px-4 py-1"><Link href="/treks/bhrigu-lake-trek" className="hover:underline">Bhrigu lake trek</Link></li>
-                <li className="px-4 py-1"><Link href="/treks/lambri-pass-trek" className="hover:underline">Lambri pass trek</Link></li>
+                <li className="px-4 py-1"><Link href="/treks/lambhri-pass-trek" className="hover:underline">lambhri pass trek</Link></li>
                 <li className="px-4 py-1"><Link href="/treks/bijli-mahadev-to-malana-chanderkhani-pass-trek" className="hover:underline">Bijli Mahadev to Malana (Chanderkhani pass)</Link></li>
                 <li className="px-4 py-1"><Link href="/treks/pin-parvati-pass-trek" className="hover:underline">Pin Parvati pass trek</Link></li>
                 <li className="px-4 py-1"><Link href="/treks/shreekhand-mahadev-kailash" className="hover:underline">Shreekhand Mahadev Kailash</Link></li>

@@ -11,8 +11,8 @@ const TICKER_ITEMS = [
     highlight: true,
   },
   {
-    label: "Lambri Pass Winter Trek — ₹17,777",
-    href: "/treks/lambri-pass-winter-trek",
+    label: "lambhri Pass Winter Trek — ₹17,777",
+    href: "/treks/lambhri-pass-winter-trek",
   },
   {
     label: "Churdhar, Triund & Bhrigu Lake guided treks from Shimla",

@@ -142,10 +142,10 @@ const IMG = {
   bhrigu2: "/assets/cloned/images/Bhrigu2.webp",
   bhrigu3: "/assets/cloned/images/Bhrigu3.webp",
   bhrigu4: "/assets/cloned/images/Bhrigu4.webp",
-  lambri1: "/assets/cloned/images/Lambri1.webp",
-  lambri2: "/assets/cloned/images/Lambri2.webp",
-  lambri3: "/assets/cloned/images/Lambri3.webp",
-  lambri4: "/assets/cloned/images/Lambri4.webp",
+  lambhri1: "/assets/cloned/images/lambri1.webp",
+  lambhri2: "/assets/cloned/images/lambri2.webp",
+  lambhri3: "/assets/cloned/images/lambri3.webp",
+  lambhri4: "/assets/cloned/images/lambri4.webp",
   bijli1: "/assets/cloned/images/Bijli1.webp",
   bijli2: "/assets/cloned/images/Bijli2.webp",
   bijli3: "/assets/cloned/images/Bijli3.webp",
@@ -218,10 +218,10 @@ const IMG = {
   triundnew2: "/assets/cloned/images/triundnew2.webp",
   triundnew3: "/assets/cloned/images/triundnew3.webp",
   triundnew4: "/assets/cloned/images/triundnew4.webp",
-  lambrinew1: "/assets/cloned/images/lambrinew1.webp",
-  lambrinew2: "/assets/cloned/images/lambrinew2.webp",
-  lambrinew3: "/assets/cloned/images/lambrinew3.webp",
-  lambrinew4: "/assets/cloned/images/lambrinew4.webp",
+  lambhrinew1: "/assets/cloned/images/lambrinew1.webp",
+  lambhrinew2: "/assets/cloned/images/lambrinew2.webp",
+  lambhrinew3: "/assets/cloned/images/lambrinew3.webp",
+  lambhrinew4: "/assets/cloned/images/lambrinew4.webp",
 
 };
 
@@ -235,7 +235,7 @@ export const trekImages: Record<string, TrekData["images"]> = {
   "beas-kund-trek": { main: IMG.beas1, leftTop: IMG.beas2, leftBottom: IMG.beas3, right: IMG.beas4 },
   "bhrigu-lake-trek": { main: IMG.bhrigu1, leftTop: IMG.bhrigu2, leftBottom: IMG.bhrigu3, right: IMG.bhrigu4 },
   "hampta-pass-with-chandratal-lake": { main: IMG.hmta1, leftTop: IMG.hmta2, leftBottom: IMG.hmta3, right: IMG.hmta4 },
-  "lambri-pass-trek": { main: IMG.lambri1, leftTop: IMG.lambri2, leftBottom: IMG.lambri3, right: IMG.lambri4 },
+  "lambhri-pass-trek": { main: IMG.lambhri1, leftTop: IMG.lambhri2, leftBottom: IMG.lambhri3, right: IMG.lambhri4 },
   "bijli-mahadev-to-malana-chanderkhani-pass-trek": { main: IMG.bijli1, leftTop: IMG.bijli2, leftBottom: IMG.bijli3, right: IMG.bijli4 },
   "pin-parvati-pass-trek": { main: IMG.pinParvati1, leftTop: IMG.pinParvati2, leftBottom: IMG.pinParvati3, right: IMG.pinParvati4 },
   "shreekhand-mahadev-kailash": { main: IMG.shreekhand1, leftTop: IMG.shreekhand2, leftBottom: IMG.shreekhand3, right: IMG.shreekhand4 },
@@ -253,7 +253,7 @@ export const trekImages: Record<string, TrekData["images"]> = {
   "4x4-spiti-expedition": { main: IMG.spitiRoadexp1, leftTop: IMG.spitiRoadexp2, leftBottom: IMG.spitiRoadexp3, right: IMG.spitiRoadexp4 },
   "winter-spiti-kinnaur-4x4-expedition": { main: IMG.kinnaurexp1, leftTop: IMG.kinnaurexp2, leftBottom: IMG.kinnaurexp3, right: IMG.kinnaurexp4 },
   "triund-snowline-lacagot-winter-trek-lahesh-cave": { main: IMG.triundnew1, leftTop: IMG.triundnew2, leftBottom: IMG.triundnew3, right: IMG.triundnew4 },
-  "lambri-pass-winter-trek": { main: IMG.lambrinew1, leftTop: IMG.lambrinew2, leftBottom: IMG.lambrinew3, right: IMG.lambrinew4 },
+  "lambhri-pass-winter-trek": { main: IMG.lambhrinew1, leftTop: IMG.lambhrinew2, leftBottom: IMG.lambhrinew3, right: IMG.lambhrinew4 },
 };
 
 export const treks: Record<string, TrekData> = {
@@ -545,7 +545,7 @@ export const treks: Record<string, TrekData> = {
     ],
     otherTreks: [
       { name: "Bhrigu Lake Trek", href: "/treks/bhrigu-lake-trek", duration: "2-3 Days" },
-      { name: "Lambri Pass", href: "/treks/lambri-pass-trek", duration: "3-4 Days" },
+      { name: "lambhri Pass", href: "/treks/lambhri-pass-trek", duration: "3-4 Days" },
     ],
   },
 
@@ -642,7 +642,7 @@ export const treks: Record<string, TrekData> = {
     galleryTitle: "Moments in the Mountains",
     otherTreks: [
       { name: "Beas Kund Trek", href: "/treks/beas-kund-trek", duration: "3-4 Days" },
-      { name: "Lambri Pass", href: "/treks/lambri-pass-trek", duration: "3-4 Days" },
+      { name: "lambhri Pass", href: "/treks/lambhri-pass-trek", duration: "3-4 Days" },
     ],
   },
 
@@ -697,8 +697,8 @@ export const treks: Record<string, TrekData> = {
     ],
   },
 
-  "lambri-pass-trek": {
-    name: "Lambri Pass Trek",
+  "lambhri-pass-trek": {
+    name: "lambhri Pass Trek",
     region: "Kullu Manali",
     duration: "3-4 Days",
     price: "₹17,777",
@@ -706,11 +706,11 @@ export const treks: Record<string, TrekData> = {
     distance: "~18 km round trip",
     difficulty: "Moderate",
     bestTime: "May to October",
-    description: "A beautiful trek through dense forests to Lambri Pass with stunning views of the Kullu Valley and surrounding peaks.",
+    description: "A beautiful trek through dense forests to lambhri Pass with stunning views of the Kullu Valley and surrounding peaks.",
     tags: ["CUSTOMIZABLE", "3-4 Days", "4.6 (67+ Reviews)", "Forest Trek"],
     itinerary: [
-      { day: "Day 1", title: "Manali to Base", description: "Drive to Lambri village and start trek.", highlights: ["Village visit", "Forest start", "Base camp"] },
-      { day: "Day 2", title: "Trek to Pass", description: "Trek through forests to Lambri Pass.", highlights: ["Forest trail", "Pass crossing", "Valley views"] },
+      { day: "Day 1", title: "Manali to Base", description: "Drive to lambhri village and start trek.", highlights: ["Village visit", "Forest start", "Base camp"] },
+      { day: "Day 2", title: "Trek to Pass", description: "Trek through forests to lambhri Pass.", highlights: ["Forest trail", "Pass crossing", "Valley views"] },
       { day: "Day 3", title: "Return", description: "Descend back to village and return to Manali.", highlights: ["Descent", "Return"] },
       { day: "Day 4", title: "Manali", description: "Free day in Manali or optional activities.", highlights: ["Manali explore", "Rest"] },
     ],
@@ -724,10 +724,10 @@ export const treks: Record<string, TrekData> = {
     fitness: commonFitness,
     seasons: commonSeasons,
     faqs: [
-      { question: "How difficult is Lambri Pass?", answer: "Moderate difficulty suitable for most trekkers." },
+      { question: "How difficult is lambhri Pass?", answer: "Moderate difficulty suitable for most trekkers." },
       { question: "Best time?", answer: "May to October." },
       { question: "Fitness needed?", answer: "Basic fitness sufficient." },
-      { question: "Where does it start?", answer: "From Lambri village near Manali." },
+      { question: "Where does it start?", answer: "From lambhri village near Manali." },
     ],
     otherTreks: [
       { name: "Beas Kund Trek", href: "/treks/beas-kund-trek", duration: "3-4 Days" },
@@ -736,8 +736,8 @@ export const treks: Record<string, TrekData> = {
   },
 
 
-  "lambri-pass-winter-trek": {
-    name: "Lambri Pass Winter Trek",
+  "lambhri-pass-winter-trek": {
+    name: "lambhri Pass Winter Trek",
     region: "Kullu Manali",
     duration: "4-5 Days",
     price: "₹17,777",
@@ -747,7 +747,7 @@ export const treks: Record<string, TrekData> = {
     bestTime: "December to March",
 
     description:
-      "Discover the untouched winter wilderness of Himachal Pradesh on the Lambri Pass Winter Trek. Journey through enchanting deodar forests, snow-covered mountain trails, and remote alpine landscapes as you gradually ascend towards the spectacular Lambri Pass. Experience breathtaking panoramic views of the surrounding Himalayan ranges and the snow-clad Kullu Valley on this offbeat winter adventure, perfect for trekkers seeking solitude, pristine snowfields, and an authentic high-altitude mountain experience.",
+      "Discover the untouched winter wilderness of Himachal Pradesh on the lambhri Pass Winter Trek. Journey through enchanting deodar forests, snow-covered mountain trails, and remote alpine landscapes as you gradually ascend towards the spectacular lambhri Pass. Experience breathtaking panoramic views of the surrounding Himalayan ranges and the snow-clad Kullu Valley on this offbeat winter adventure, perfect for trekkers seeking solitude, pristine snowfields, and an authentic high-altitude mountain experience.",
 
     tags: [
       "WINTER SPECIAL",
@@ -759,9 +759,9 @@ export const treks: Record<string, TrekData> = {
     itinerary: [
       {
         day: "Day 1",
-        title: "Manali to Lambri Village – Journey to the Mountains",
+        title: "Manali to lambhri Village – Journey to the Mountains",
         description:
-          "Begin your adventure with a scenic drive from Manali towards the Lambri region, passing through picturesque mountain villages and beautiful Himalayan landscapes. Upon reaching the starting point, meet your trekking team and prepare for the journey ahead. Begin trekking through dense deodar and pine forests, following scenic mountain trails towards the designated base camp. Settle into camp, enjoy the peaceful surroundings, and prepare for the high-altitude adventure ahead.",
+          "Begin your adventure with a scenic drive from Manali towards the lambhri region, passing through picturesque mountain villages and beautiful Himalayan landscapes. Upon reaching the starting point, meet your trekking team and prepare for the journey ahead. Begin trekking through dense deodar and pine forests, following scenic mountain trails towards the designated base camp. Settle into camp, enjoy the peaceful surroundings, and prepare for the high-altitude adventure ahead.",
         highlights: [
           "Scenic mountain drive from Manali",
           "Traditional Himalayan village landscapes",
@@ -785,12 +785,12 @@ export const treks: Record<string, TrekData> = {
       },
       {
         day: "Day 3",
-        title: "Lambri Pass Expedition – The Himalayan Summit Experience",
+        title: "lambhri Pass Expedition – The Himalayan Summit Experience",
         description:
-          "Begin the day early for the most adventurous section of the trek. Ascend towards Lambri Pass through snow-covered slopes and exposed mountain terrain, accompanied by experienced local trekking guides. As you approach the pass, enjoy increasingly expansive views of the surrounding Himalayan landscape. Spend time appreciating the magnificent mountain panorama, subject to weather and route conditions, before carefully descending to the designated campsite for the night.",
+          "Begin the day early for the most adventurous section of the trek. Ascend towards lambhri Pass through snow-covered slopes and exposed mountain terrain, accompanied by experienced local trekking guides. As you approach the pass, enjoy increasingly expansive views of the surrounding Himalayan landscape. Spend time appreciating the magnificent mountain panorama, subject to weather and route conditions, before carefully descending to the designated campsite for the night.",
         highlights: [
           "Early morning mountain ascent",
-          "Lambri Pass exploration",
+          "lambhri Pass exploration",
           "Spectacular Himalayan panoramas",
           "Snow-covered alpine terrain",
           "Guided descent to campsite"
@@ -798,22 +798,22 @@ export const treks: Record<string, TrekData> = {
       },
       {
         day: "Day 4",
-        title: "Ridge Camp to Lambri Village – Return Through the Forests",
+        title: "Ridge Camp to lambhri Village – Return Through the Forests",
         description:
-          "Wake up to the peaceful atmosphere of the high Himalayas and enjoy breakfast at camp. Begin your descent along the mountain trail, passing through beautiful snow-covered ridges and dense forest sections. Take in the last glimpses of the surrounding peaks as you gradually make your way towards Lambri village. Upon arrival, relax and enjoy a well-deserved evening in the mountain surroundings.",
+          "Wake up to the peaceful atmosphere of the high Himalayas and enjoy breakfast at camp. Begin your descent along the mountain trail, passing through beautiful snow-covered ridges and dense forest sections. Take in the last glimpses of the surrounding peaks as you gradually make your way towards lambhri village. Upon arrival, relax and enjoy a well-deserved evening in the mountain surroundings.",
         highlights: [
           "Morning Himalayan views",
           "Scenic mountain descent",
           "Winter forest landscapes",
-          "Return to Lambri village",
+          "Return to lambhri village",
           "Evening at the mountain village"
         ]
       },
       {
         day: "Day 5",
-        title: "Lambri Village to Manali – Departure",
+        title: "lambhri Village to Manali – Departure",
         description:
-          "Enjoy breakfast before bidding farewell to the peaceful Himalayan surroundings. Board your vehicle for the return journey to Manali, passing through beautiful mountain valleys and picturesque landscapes. Arrive in Manali with unforgettable memories of your winter expedition through the spectacular Lambri Pass region.",
+          "Enjoy breakfast before bidding farewell to the peaceful Himalayan surroundings. Board your vehicle for the return journey to Manali, passing through beautiful mountain valleys and picturesque landscapes. Arrive in Manali with unforgettable memories of your winter expedition through the spectacular lambhri Pass region.",
         highlights: [
           "Breakfast at the village",
           "Scenic Himalayan drive",
@@ -826,7 +826,7 @@ export const treks: Record<string, TrekData> = {
     highlights: [
       {
         icon: "mountain",
-        title: "Lambri Pass Expedition",
+        title: "lambhri Pass Expedition",
         description:
           "Explore a spectacular high-altitude mountain pass surrounded by dramatic Himalayan peaks and pristine winter landscapes."
       },
@@ -857,7 +857,7 @@ export const treks: Record<string, TrekData> = {
       {
         title: "Winter Season (December – February)",
         text:
-          "Winter brings a dramatic transformation to the Lambri region, with snow-covered forests, mountain slopes, and alpine ridges. Snowfall and trail conditions vary throughout the season, creating a dynamic winter trekking experience."
+          "Winter brings a dramatic transformation to the lambhri region, with snow-covered forests, mountain slopes, and alpine ridges. Snowfall and trail conditions vary throughout the season, creating a dynamic winter trekking experience."
       },
       {
         title: "Late Winter & Early Spring (March)",
@@ -868,12 +868,12 @@ export const treks: Record<string, TrekData> = {
 
     faqs: [
       {
-        question: "How difficult is the Lambri Pass Winter Trek?",
+        question: "How difficult is the lambhri Pass Winter Trek?",
         answer:
           "The trek is graded moderate to difficult, particularly during winter when snow-covered trails, steep ascents, and high-altitude conditions increase the physical demands. Good stamina, proper preparation, and previous trekking experience are recommended."
       },
       {
-        question: "What is the best time to do the Lambri Pass Winter Trek?",
+        question: "What is the best time to do the lambhri Pass Winter Trek?",
         answer:
           "December to March is the general winter trekking window. Snow conditions, accessibility, and weather vary each year, so the final trekking dates should be planned according to local conditions."
       },
@@ -883,17 +883,17 @@ export const treks: Record<string, TrekData> = {
           "The trek should be undertaken with experienced local mountain guides and appropriate winter safety equipment. Snow traction gear, suitable clothing, and other technical equipment should be arranged according to the prevailing trail conditions and the confirmed trek package."
       },
       {
-        question: "Where does the Lambri Pass Winter Trek start?",
+        question: "Where does the lambhri Pass Winter Trek start?",
         answer:
-          "The itinerary is planned around the Lambri region, with the journey beginning from Manali and continuing by road to the designated trekking starting point. The exact trailhead should be confirmed before departure."
+          "The itinerary is planned around the lambhri region, with the journey beginning from Manali and continuing by road to the designated trekking starting point. The exact trailhead should be confirmed before departure."
       },
       {
-        question: "Is the Lambri Pass Winter Trek suitable for beginners?",
+        question: "Is the lambhri Pass Winter Trek suitable for beginners?",
         answer:
           "This trek is better suited to trekkers with good physical fitness and some previous mountain trekking experience. Winter conditions can make the route considerably more demanding, so beginners should undertake it only after proper preparation and a guide's assessment."
       },
       {
-        question: "What should I pack for the Lambri Pass Winter Trek?",
+        question: "What should I pack for the lambhri Pass Winter Trek?",
         answer:
           "Carry insulated winter jackets, thermal base layers, waterproof trekking trousers, warm gloves, woollen socks, waterproof trekking boots, sunglasses, sunscreen, and a suitable backpack. Additional snow equipment and camping gear should be arranged according to the trek operator's inclusions."
       },
@@ -906,8 +906,8 @@ export const treks: Record<string, TrekData> = {
 
     otherTreks: [
       {
-        name: "Lambri Pass Trek",
-        href: "/treks/lambri-pass-trek",
+        name: "lambhri Pass Trek",
+        href: "/treks/lambhri-pass-trek",
         duration: "3-4 Days"
       },
       {
@@ -1165,7 +1165,7 @@ export const treks: Record<string, TrekData> = {
     name: "Triund Snowline & Laka Got Winter Trek (Lahesh Cave)",
     region: "Dharamshala",
     duration: "3-4 Days",
-    price: "₹12,999",
+    price: "₹9,999",
     altitude: "3,550 m (11,647 ft)",
     distance: "~16 km round trip",
     difficulty: "Moderate",
@@ -1314,8 +1314,8 @@ export const treks: Record<string, TrekData> = {
         duration: "1-2 Days"
       },
       {
-        name: "Lambri Pass Winter Trek",
-        href: "/treks/lambri-pass-winter-trek",
+        name: "lambhri Pass Winter Trek",
+        href: "/treks/lambhri-pass-winter-trek",
         duration: "4-5 Days"
       }
     ],
@@ -1746,103 +1746,60 @@ export const treks: Record<string, TrekData> = {
 
     itinerary: [
       {
-        day: "Day 1",
-        title: "Shimla to Narkanda – Scenic Mountain Drive",
+        day: "Day 0",
+        title: "Delhi to Shimla",
         description:
-          "Begin your journey from Shimla towards Narkanda, enjoying scenic views of the Himalayan landscapes along the way. On arrival, visit the beautiful Tanni Jubbar Lake and experience the peaceful surroundings. Later, attend the expedition briefing in Narkanda to prepare for the upcoming journey.",
-        highlights: [
-          "Scenic drive from Shimla to Narkanda",
-          "Visit to Tanni Jubbar Lake",
-          "Expedition briefing and trip orientation",
-          "Overnight stay in Narkanda",
-        ],
+          "Travel from Delhi to Shimla and get ready for the Winter Spiti-Kinnaur expedition. On arrival, rest and prepare for the road journey ahead.",
+        highlights: ["Journey from Delhi to Shimla", "Arrival and rest", "Overnight stay in Shimla"],
+      },
+      {
+        day: "Day 1",
+        title: "Rampur arrival & briefing session",
+        description:
+          "After breakfast, drive from Shimla via Narkanda to Rampur, enjoying mountain views along the way. In the evening, join the expedition briefing to understand the route, winter safety and vehicle arrangements.",
+        highlights: ["Scenic drive via Narkanda", "Arrival in Rampur", "Expedition briefing", "Overnight stay in Rampur"],
       },
       {
         day: "Day 2",
-        title: "Narkanda to Rakcham – Exploring Sangla Valley",
+        title: "Rampur to Chitkul – last village",
         description:
-          "After breakfast, proceed towards the picturesque Sangla Valley, travelling through the beautiful landscapes of Kinnaur. Explore Sangla and continue towards Chitkul, a charming Himalayan village popularly known as one of the last inhabited villages near the India–Tibet border. Later, drive to Rakcham for an overnight stay. Sightseeing and travel are subject to winter road conditions and local accessibility.",
-        highlights: [
-          "Scenic drive through Kinnaur Valley",
-          "Explore the beautiful Sangla village",
-          "Visit Chitkul village, subject to road access",
-          "Overnight stay in Rakcham",
-        ],
+          "Drive from Rampur into Kinnaur and through the Sangla Valley to Chitkul, popularly known as one of the last inhabited villages near the India–Tibet border. Road access depends on snow and local conditions.",
+        highlights: ["Scenic Kinnaur drive", "Explore Sangla Valley", "Visit Chitkul village", "Overnight stay in Chitkul or Rakcham"],
       },
       {
         day: "Day 3",
-        title: "Rakcham to Nako – Journey into Spiti Valley",
+        title: "Chitkul to Kaza transfer",
         description:
-          "Enjoy breakfast before continuing your journey towards Nako through the spectacular mountain landscapes of Kinnaur. Experience the changing Himalayan scenery as you approach the higher-altitude regions of Spiti. On arrival, visit the serene Nako Lake, subject to weather and local accessibility. Spend the evening exploring the peaceful surroundings and enjoy an overnight stay in Nako.",
-        highlights: [
-          "Scenic mountain drive towards Nako",
-          "Explore the beautiful Nako village",
-          "Visit Nako Lake, subject to accessibility",
-          "Overnight stay in Nako",
-        ],
+          "Start early for the long drive to Kaza, passing through Nako and Tabo as the landscape changes from Kinnaur to Spiti. Stops depend on daylight, weather and road conditions.",
+        highlights: ["Early morning departure", "Drive past Nako and Tabo", "Arrival in Kaza", "Overnight stay in Kaza"],
       },
       {
         day: "Day 4",
-        title: "Nako to Tabo – Monasteries and Himalayan Heritage",
+        title: "Kaza sightseeing",
         description:
-          "After breakfast, depart for Tabo, travelling through the dramatic landscapes of the Spiti region. En route, visit the ancient Dhankar Monastery, perched dramatically above the valley, offering beautiful views of the surrounding mountains. Continue towards Tabo and explore the historic Tabo Monastery, renowned for its rich Buddhist heritage and traditional architecture. Sightseeing will depend on monastery opening hours and road conditions.",
-        highlights: [
-          "Drive through the scenic Spiti Valley",
-          "Visit the historic Dhankar Monastery",
-          "Explore the ancient Tabo Monastery",
-          "Overnight stay in Tabo",
-        ],
+          "Spend the day exploring around Kaza, including Key Monastery, Kibber village and Chicham Bridge. Take it easy to help your body adjust to the altitude.",
+        highlights: ["Key Monastery", "Kibber village", "Chicham Bridge", "Overnight stay in Kaza"],
       },
       {
         day: "Day 5",
-        title: "Tabo to Kaza – Discovering the Heart of Spiti",
+        title: "Off-roading & Kaza exploration",
         description:
-          "Begin the day with breakfast and continue towards Kaza, the main town and administrative centre of Spiti Valley. En route, visit the iconic Key Monastery, known for its hilltop setting and Tibetan Buddhist heritage. Explore Kaza town and proceed towards Kibber village and the spectacular Chicham Bridge, one of the region's most remarkable engineering landmarks. Visits will be planned according to weather, daylight and road accessibility.",
-        highlights: [
-          "Visit the iconic Key Monastery",
-          "Explore Kaza town and local surroundings",
-          "Discover the traditional village of Kibber",
-          "Visit the spectacular Chicham Bridge",
-          "Overnight stay in Kaza",
-        ],
+          "Enjoy a 4×4 off-road drive around Kaza, with possible visits to Langza, Hikkim and Komic. The route will be chosen according to snow, road access and safety.",
+        highlights: ["4×4 off-road experience", "Langza, Hikkim and Komic, subject to access", "Explore Kaza market", "Overnight stay in Kaza"],
       },
       {
         day: "Day 6",
-        title: "Kaza – Leisure, Acclimatisation and Local Exploration",
+        title: "Kaza to Kalpa transfer",
         description:
-          "Enjoy a flexible day in Kaza to relax, acclimatise to the high-altitude environment and explore the surrounding region at a comfortable pace. Depending on weather and road conditions, you may opt for additional local sightseeing or spend time discovering the unique culture, traditional lifestyle and scenic beauty of Spiti Valley. This buffer day also provides flexibility in case of weather-related or road delays.",
-        highlights: [
-          "Leisure day in Kaza",
-          "Time for high-altitude acclimatisation",
-          "Optional local sightseeing, subject to conditions",
-          "Weather and road contingency buffer",
-          "Overnight stay in Kaza",
-        ],
+          "After breakfast, drive from Kaza to Kalpa through the landscapes of Spiti and Kinnaur. Relax and explore the village, depending on your arrival time.",
+        highlights: ["Scenic drive from Kaza to Kalpa", "Explore Kalpa", "Overnight stay in Kalpa"],
       },
       {
         day: "Day 7",
-        title: "Kaza to Kalpa – Return Through the Himalayan Valleys",
+        title: "Departure towards Shimla / Delhi",
         description:
-          "After breakfast, begin your return journey from Kaza towards Kalpa, passing through the breathtaking landscapes of Spiti and Kinnaur. Enjoy picturesque mountain views and the changing scenery along the route. On arrival in Kalpa, explore the local market and visit Reckong Peo Monastery, depending on your arrival time and accessibility. Enjoy a relaxing evening with an overnight stay in Kalpa.",
-        highlights: [
-          "Scenic drive from Kaza to Kalpa",
-          "Experience the landscapes of Spiti and Kinnaur",
-          "Explore Kalpa Market",
-          "Visit Reckong Peo Monastery, subject to access",
-          "Overnight stay in Kalpa",
-        ],
-      },
-      {
-        day: "Day 8",
-        title: "Kalpa to Shimla – Departure with Mountain Memories",
-        description:
-          "After breakfast, check out and begin your return journey from Kalpa to Shimla. Enjoy the final views of the magnificent Himalayan landscapes along the way. Arrive in Shimla by approximately 6:00 p.m., marking the end of your memorable Spiti Valley expedition. The arrival time is tentative and may vary depending on road, traffic and weather conditions.",
-        highlights: [
-          "Breakfast and hotel checkout",
-          "Scenic return drive from Kalpa to Shimla",
-          "Planned arrival in Shimla by 6:00 p.m.",
-          "End of the Spiti Valley expedition",
-        ],
+          "Check out after breakfast and drive back to Shimla, with onward travel towards Delhi. Arrival times may vary with road, traffic and weather conditions.",
+        highlights: ["Breakfast and checkout", "Return drive to Shimla", "Onward departure towards Delhi", "End of the expedition"],
       },
     ],
 
