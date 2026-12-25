@@ -1060,7 +1060,7 @@ export default function SiteHeader({
                 onClick={() => setActiveCertificate("hai")}
                 className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-3 py-2 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white"
               >
-                HAI-USSOS/WFA+/1226/02
+                WFA
               </button>
 
               <button
@@ -1068,7 +1068,7 @@ export default function SiteHeader({
                 onClick={() => setActiveCertificate("udyam")}
                 className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-3 py-2 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white"
               >
-                UDYAM-HP-09-0043309
+                URC
               </button>
             </div>
 
@@ -1182,7 +1182,7 @@ export default function SiteHeader({
                 }}
                 className="w-full rounded-lg border border-[#c1a766]/50 bg-white px-3 py-3 text-left text-xs font-semibold text-[#12352B] hover:bg-[#f4f1e6]"
               >
-                HAI-USSOS/WFA+/1226/02
+                WFA
                 <span className="ml-2 text-[10px] text-[#a88639]">
                   View Certificate ↗
                 </span>
@@ -1195,7 +1195,7 @@ export default function SiteHeader({
                 }}
                 className="w-full rounded-lg border border-[#c1a766]/50 bg-white px-3 py-3 text-left text-xs font-semibold text-[#12352B] hover:bg-[#f4f1e6]"
               >
-                UDYAM-HP-09-0043309
+                URC
                 <span className="ml-2 text-[10px] text-[#a88639]">
                   View Certificate ↗
                 </span>
