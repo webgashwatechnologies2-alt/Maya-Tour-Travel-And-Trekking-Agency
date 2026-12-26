@@ -941,7 +941,7 @@ export default function SiteHeader({
         </div>
 
         <nav
-          className={`flex w-full items-center justify-between gap-3.5 px-7 py-[0.4375rem] transition-all duration-300 max-lg:gap-4 max-lg:py-2 max-md:px-5 md:max-lg:px-8 2xl:gap-[0.9375rem] 2xl:px-7.5 2xl:py-[7.5px] ${
+          className={`flex w-full items-center justify-between gap-2 px-4 py-[0.4375rem] transition-all duration-300 max-xl:gap-4 max-xl:py-2 max-md:px-5 md:max-xl:px-8 xl:px-5 2xl:gap-[0.9375rem] 2xl:px-7.5 2xl:py-[7.5px] ${
             isScrolled || isForceWhite
               ? "bg-white shadow-md"
               : "bg-transparent"
@@ -1020,11 +1020,11 @@ export default function SiteHeader({
             alt="Himachal Tourism"
             width="447"
             height="447"
-            className="hidden h-10 w-10 shrink-0 object-contain max-lg:block max-sm:h-8 max-sm:w-8"
+            className="hidden h-10 w-10 shrink-0 object-contain max-xl:block max-sm:h-8 max-sm:w-8"
           />
 
           <div
-            className={`flex min-w-0 items-center gap-[3.5px] max-lg:hidden 2xl:gap-1 ${
+            className={`flex min-w-0 shrink-0 items-center gap-[3.5px] whitespace-nowrap max-xl:hidden 2xl:gap-1 ${
               isScrolled || isForceWhite
                 ? "[&>a]:!text-[#111111] [&>a:hover]:!text-[#C9A84C] [&>div>a]:!text-[#111111] [&>div>a:hover]:!text-[#C9A84C]"
                 : ""
@@ -1053,12 +1053,12 @@ export default function SiteHeader({
             )}
           </div>
 
-          <div className="flex min-w-0 shrink-0 items-center gap-[0.4375rem] max-lg:hidden 2xl:gap-[7.5px]">
-            <div className="flex flex-nowrap items-center gap-2">
+          <div className="flex min-w-0 shrink-0 items-center gap-1.5 max-xl:hidden 2xl:gap-[7.5px]">
+            <div className="flex flex-nowrap items-center gap-1.5 2xl:gap-2">
               <button
                 type="button"
                 onClick={() => setActiveCertificate("hai")}
-                className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-3 py-2 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white"
+                className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-2.5 py-1.5 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white 2xl:px-3 2xl:py-2"
               >
                 WFA
               </button>
@@ -1066,7 +1066,7 @@ export default function SiteHeader({
               <button
                 type="button"
                 onClick={() => setActiveCertificate("udyam")}
-                className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-3 py-2 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white"
+                className="whitespace-nowrap rounded-md border border-[#c1a766]/50 bg-white px-2.5 py-1.5 text-xs font-semibold text-[#12352B] transition hover:bg-[#12352B] hover:text-white 2xl:px-3 2xl:py-2"
               >
                 URC
               </button>
@@ -1075,7 +1075,7 @@ export default function SiteHeader({
             <img
               src="/assets/cloned/images/himachal-tourism-logo.webp"
               alt="Himachal Tourism"
-              className="h-12 w-auto object-contain"
+              className="h-10 w-auto shrink-0 object-contain 2xl:h-12"
               style={{ borderRadius: "5px" }}
             />
 
@@ -1084,7 +1084,7 @@ export default function SiteHeader({
             />
 
             <a
-              className="flex min-w-0 cursor-pointer items-center gap-[5.3px] rounded-full border border-[#25D366] bg-[#25D366] px-3.5 py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#128C7E]"
+              className="flex min-w-0 shrink-0 cursor-pointer items-center gap-[5.3px] whitespace-nowrap rounded-full border border-[#25D366] bg-[#25D366] px-3 py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#128C7E] 2xl:px-3.5"
               href="https://wa.me/919805607017?text=Hi%20Maya%20Tour%20Travel%2C%20I%20want%20to%20plan%20a%20Himachal%20trip."
             >
               <Icon />
@@ -1099,13 +1099,13 @@ export default function SiteHeader({
                 )
               }
               aria-haspopup="dialog"
-              className="flex min-w-0 items-center gap-[5.3px] rounded-full bg-[#C9A84C] px-[17.5px] py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#ddc16f]"
+              className="flex min-w-0 shrink-0 items-center gap-[5.3px] whitespace-nowrap rounded-full bg-[#C9A84C] px-3.5 py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#ddc16f] 2xl:px-[17.5px]"
             >
               Plan Trip
             </button>
 
             <a
-              className="flex min-w-0 items-center gap-[5.3px] rounded-full bg-[#2563EB] px-[17.5px] py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#1D4ED8]"
+              className="flex min-w-0 shrink-0 items-center gap-[5.3px] whitespace-nowrap rounded-full bg-[#2563EB] px-3.5 py-[0.4375rem] text-[0.5625rem] font-bold uppercase leading-[0.875rem] tracking-[1.37px] text-white transition-all hover:bg-[#1D4ED8] 2xl:px-[17.5px]"
               href="/paynow"
             >
               <Icon2 />
@@ -1114,7 +1114,7 @@ export default function SiteHeader({
           </div>
 
           <button
-            className="hidden min-w-0 items-center gap-1.5 rounded-full border border-[#173f32] bg-white px-3 py-2 text-[0.625rem] font-bold uppercase text-[#111111] shadow-sm max-lg:flex"
+            className="hidden min-w-0 shrink-0 items-center gap-1.5 rounded-full border border-[#173f32] bg-white px-3 py-2 text-[0.625rem] font-bold uppercase text-[#111111] shadow-sm max-xl:flex"
             type="button"
             aria-label={
               isMobileMenuOpen
@@ -1135,7 +1135,7 @@ export default function SiteHeader({
         <div
           id="mobile-navigation"
           hidden={!isMobileMenuOpen}
-          className="absolute inset-x-0 top-full max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-[#e5e7eb] bg-white px-5 py-4 shadow-lg lg:hidden"
+          className="absolute inset-x-0 top-full max-h-[calc(100dvh-7rem)] overflow-y-auto border-t border-[#e5e7eb] bg-white px-5 py-4 shadow-lg xl:hidden"
         >
           <nav
             aria-label="Mobile navigation"
